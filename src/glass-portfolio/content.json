@@ -1,0 +1,791 @@
+{
+  "schemaVersion": 1,
+  "profile": {
+    "name": "郭文鹏",
+    "nameEn": "GUO WENPENG",
+    "title": "体验设计师",
+    "titleEn": "EXPERIENCE DESIGNER • CREATIVE DIRECTOR",
+    "loadingTitle": "UI/UX & AIGC DESIGNER",
+    "intro": "你好，我是郭文鹏。专注体验设计，探索视觉、交互与 AIGC 创意融合，以及坚持对 AI Coding 的不断探索，长跑培养了我的坚持与耐心，我始终相信，出色的设计，离不开长久不断的打磨。",
+    "bio": "我目前就读于双一流、211重点院校——福州大学产品设计专业。我热爱将扎实的交互人机理论、三维概念插画、严密的设计组件规范，与最新的 AI 辅助创作工具完美结合。我曾在知名票务平台上海纷玩岛文化发展有限公司深度参与核心体验设计，用极具张力的视觉和丝滑微操动效为产品赋予独特的商业价值。",
+    "disciplines": [
+      "交互设计",
+      "运营视觉",
+      "AI Coding"
+    ],
+    "tools": [
+      "Figma",
+      "Ae",
+      "Weavy",
+      "Codex"
+    ],
+    "designCreed": "形式服从物理，像素饱含温度",
+    "education": {
+      "id": "exp-2",
+      "company": "福州大学 (双一流211重点高校)",
+      "companyEn": "Fuzhou University • Product Design",
+      "role": "产品设计专业本科 (B.A. in Product Design)",
+      "period": "2024.09 - 2028.06 / 福建",
+      "description": "就读于双一流、211重点院校——福州大学产品设计专业。学习扎实的产品设计、交互系统与视觉传达理论，同时结合 AI Coding 工具实践与 AIGC 辅助设计工作流。",
+      "achievements": [
+        "修读产品设计、人机工程学、交互设计与视觉传达课程，构建严密的设计逻辑与美学素养。",
+        "AI Coding 实践：利用 AI Coding 工具辅助完成前端页面开发与交互效果实现，快速验证 UI 设计方案，缩短设计与开发之间的沟通成本。",
+        "深入探索 AIGC 辅助设计流程（Midjourney, Stable Diffusion, SD3, 3D 模型生成），建立高效可复用的 AI 设计工作流。"
+      ],
+      "tags": [
+        "双一流211",
+        "产品设计",
+        "AI Coding实践",
+        "人机工程学",
+        "AIGC工作流"
+      ]
+    }
+  },
+  "navigation": [
+    {
+      "id": "intro",
+      "label": "个人介绍",
+      "href": "#intro"
+    },
+    {
+      "id": "experience",
+      "label": "工作经历",
+      "href": "#experience"
+    },
+    {
+      "id": "projects",
+      "label": "项目作品",
+      "href": "#projects"
+    },
+    {
+      "id": "beyond",
+      "label": "设计之外",
+      "href": "#beyond"
+    },
+    {
+      "id": "contact",
+      "label": "联系我",
+      "href": "#contact"
+    }
+  ],
+  "sections": {
+    "cover": {
+      "id": "cover",
+      "label": "郭文鹏作品集",
+      "cta": "浏览项目作品集",
+      "ctaHref": "#projects"
+    },
+    "intro": {
+      "id": "intro",
+      "eyebrow": "01 / INTRODUCTION",
+      "title": "HELLO!"
+    },
+    "experience": {
+      "id": "experience",
+      "eyebrow": "02 / RESUME",
+      "title": "工作履历"
+    },
+    "projects": {
+      "id": "projects",
+      "eyebrow": "03 / SELECTED WORKS",
+      "title": "核心案例展盘"
+    },
+    "beyond": {
+      "id": "beyond",
+      "eyebrow": "04 / BEYOND PIXELS",
+      "title": "设计之外的狂热"
+    },
+    "contact": {
+      "id": "contact",
+      "eyebrow": "05 / TALK TO ME",
+      "title": "期待与你合作",
+      "subtitle": "创造打动用户的设计体验",
+      "description": "无论是兼职接单、项目咨询、产品交互改版，或是关于设计方向的交流探讨，都可以留下你的需求，我会及时回复。"
+    }
+  },
+  "experience": [
+    {
+      "id": "exp-1",
+      "company": "上海明辉文化发展有限公司",
+      "companyEn": "Shanghai Minghui Culture Development Co., Ltd.",
+      "role": "UI 实习生 (UI Design Intern)",
+      "period": "2026.05 - 2026.08 / 上海",
+      "description": "参与纷玩岛 App 核心页面 UI 设计与迭代，同时参与设计规范整理、组件库维护以及研发交付跟进，推动设计方案高质量落地。",
+      "achievements": [
+        "负责 App 核心页面的 UI 设计与迭代，通过优化信息层级、提升内容展示效率及完善视觉规范，推动设计方案高质量落地。",
+        "参与设计规范整理、组件库维护以及研发交付跟进，确保界面高保真还原。",
+        "参与纷玩岛 App 产品体验优化工作。协助梳理用户需求与体验痛点，参与产品信息架构优化、交互流程设计及视觉界面升级。"
+      ],
+      "tags": [
+        "UI设计",
+        "纷玩岛App",
+        "设计规范",
+        "组件库维护",
+        "研发跟进"
+      ]
+    },
+    {
+      "id": "exp-2",
+      "company": "福州大学 (双一流211重点高校)",
+      "companyEn": "Fuzhou University • Product Design",
+      "role": "产品设计专业本科 (B.A. in Product Design)",
+      "period": "2024.09 - 2028.06 / 福建",
+      "description": "就读于双一流、211重点院校——福州大学产品设计专业。学习扎实的产品设计、交互系统与视觉传达理论，同时结合 AI Coding 工具实践与 AIGC 辅助设计工作流。",
+      "achievements": [
+        "修读产品设计、人机工程学、交互设计与视觉传达课程，构建严密的设计逻辑与美学素养。",
+        "AI Coding 实践：利用 AI Coding 工具辅助完成前端页面开发与交互效果实现，快速验证 UI 设计方案，缩短设计与开发之间的沟通成本。",
+        "深入探索 AIGC 辅助设计流程（Midjourney, Stable Diffusion, SD3, 3D 模型生成），建立高效可复用的 AI 设计工作流。"
+      ],
+      "tags": [
+        "双一流211",
+        "产品设计",
+        "AI Coding实践",
+        "人机工程学",
+        "AIGC工作流"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "纷玩岛app视觉交互改版升级",
+      "subtitle": "FenWanDao App Redesign & Design System",
+      "category": "移动端UI/UX / 购票链路重构 / 视觉升级",
+      "tags": [
+        "UI/UX设计",
+        "购票链路优化",
+        "组件库规范",
+        "设计系统",
+        "用户信任提升"
+      ],
+      "year": "2026",
+      "role": "UI/UX 实习生 / 视觉与交互设计师",
+      "description": "聚焦现场文娱与深度观演需求，针对纷玩岛 App 展开的全局视觉交互改版升级。前期参与深度用户调研与竞品分析，梳理平台在购票决策效率、内容信息获取、周边消费转化等环节的痛点；中期参与核心链路流程交互优化（如购票流程、社区互动等）以及首页、演出详情页等关键页面的视觉重构；后期建立统一视觉语言，完善页面布局、组件规范、图标体系及交互细节，与团队高保真推进落地。",
+      "challenge": "如何解决旧版页面模块视觉割裂、无统一组件规范、缺乏品牌视觉符号的问题，同时提升购票决策效率并降低用户对平台的信任焦虑？",
+      "solution": "重构页面布局与卡片层级，优化“抢票-选座-订单确认”一屏可见的便捷流转；引入专有品牌视觉符号“小岛缺口”及温柔渐变色彩系统；建立可复用的组件库与统一线条/异形图标规范，大幅增强用户信任感与购买转化。",
+      "tools": [
+        "Figma",
+        "After Effects",
+        "ProtoPie",
+        "AI Coding"
+      ],
+      "link": "https://figma.com/@cagwp66",
+      "id": "fenwandao-ux",
+      "sourceId": "aura-nest",
+      "cover": "/assets/portfolio/cover-fenwandao-ux.webp",
+      "coverWidth": 1200,
+      "coverHeight": 1353,
+      "pdf": "/assets/portfolio/fenwandao-ux-portfolio.pdf",
+      "pdfPageCount": 25,
+      "detailImages": [
+        "/assets/portfolio/details/fenwandao-ux/page-01.webp",
+        "/assets/portfolio/details/fenwandao-ux/page-02.webp",
+        "/assets/portfolio/details/fenwandao-ux/page-03.webp",
+        "/assets/portfolio/details/fenwandao-ux/page-04.webp",
+        "/assets/portfolio/details/fenwandao-ux/page-05.webp",
+        "/assets/portfolio/details/fenwandao-ux/page-06.webp",
+        "/assets/portfolio/details/fenwandao-ux/page-07.webp",
+        "/assets/portfolio/details/fenwandao-ux/page-08.webp",
+        "/assets/portfolio/details/fenwandao-ux/page-09.webp",
+        "/assets/portfolio/details/fenwandao-ux/page-10.webp",
+        "/assets/portfolio/details/fenwandao-ux/page-11.webp",
+        "/assets/portfolio/details/fenwandao-ux/page-12.webp",
+        "/assets/portfolio/details/fenwandao-ux/page-13.webp",
+        "/assets/portfolio/details/fenwandao-ux/page-14.webp",
+        "/assets/portfolio/details/fenwandao-ux/page-15.webp",
+        "/assets/portfolio/details/fenwandao-ux/page-16.webp",
+        "/assets/portfolio/details/fenwandao-ux/page-17.webp",
+        "/assets/portfolio/details/fenwandao-ux/page-18.webp",
+        "/assets/portfolio/details/fenwandao-ux/page-19.webp",
+        "/assets/portfolio/details/fenwandao-ux/page-20.webp",
+        "/assets/portfolio/details/fenwandao-ux/page-21.webp",
+        "/assets/portfolio/details/fenwandao-ux/page-22.webp",
+        "/assets/portfolio/details/fenwandao-ux/page-23.webp",
+        "/assets/portfolio/details/fenwandao-ux/page-24.webp",
+        "/assets/portfolio/details/fenwandao-ux/page-25.webp"
+      ],
+      "pages": [
+        {
+          "page": 1,
+          "src": "/assets/portfolio/details/fenwandao-ux/page-01.webp",
+          "width": 1200,
+          "height": 3744,
+          "alt": "纷玩岛app视觉交互改版升级 · 原作品集第1页"
+        },
+        {
+          "page": 2,
+          "src": "/assets/portfolio/details/fenwandao-ux/page-02.webp",
+          "width": 1200,
+          "height": 2731,
+          "alt": "纷玩岛app视觉交互改版升级 · 原作品集第2页"
+        },
+        {
+          "page": 3,
+          "src": "/assets/portfolio/details/fenwandao-ux/page-03.webp",
+          "width": 1200,
+          "height": 2755,
+          "alt": "纷玩岛app视觉交互改版升级 · 原作品集第3页"
+        },
+        {
+          "page": 4,
+          "src": "/assets/portfolio/details/fenwandao-ux/page-04.webp",
+          "width": 1200,
+          "height": 1903,
+          "alt": "纷玩岛app视觉交互改版升级 · 原作品集第4页"
+        },
+        {
+          "page": 5,
+          "src": "/assets/portfolio/details/fenwandao-ux/page-05.webp",
+          "width": 1200,
+          "height": 3980,
+          "alt": "纷玩岛app视觉交互改版升级 · 原作品集第5页"
+        },
+        {
+          "page": 6,
+          "src": "/assets/portfolio/details/fenwandao-ux/page-06.webp",
+          "width": 1200,
+          "height": 3940,
+          "alt": "纷玩岛app视觉交互改版升级 · 原作品集第6页"
+        },
+        {
+          "page": 7,
+          "src": "/assets/portfolio/details/fenwandao-ux/page-07.webp",
+          "width": 1200,
+          "height": 3467,
+          "alt": "纷玩岛app视觉交互改版升级 · 原作品集第7页"
+        },
+        {
+          "page": 8,
+          "src": "/assets/portfolio/details/fenwandao-ux/page-08.webp",
+          "width": 1200,
+          "height": 3664,
+          "alt": "纷玩岛app视觉交互改版升级 · 原作品集第8页"
+        },
+        {
+          "page": 9,
+          "src": "/assets/portfolio/details/fenwandao-ux/page-09.webp",
+          "width": 1200,
+          "height": 2445,
+          "alt": "纷玩岛app视觉交互改版升级 · 原作品集第9页"
+        },
+        {
+          "page": 10,
+          "src": "/assets/portfolio/details/fenwandao-ux/page-10.webp",
+          "width": 1200,
+          "height": 2554,
+          "alt": "纷玩岛app视觉交互改版升级 · 原作品集第10页"
+        },
+        {
+          "page": 11,
+          "src": "/assets/portfolio/details/fenwandao-ux/page-11.webp",
+          "width": 1200,
+          "height": 4235,
+          "alt": "纷玩岛app视觉交互改版升级 · 原作品集第11页"
+        },
+        {
+          "page": 12,
+          "src": "/assets/portfolio/details/fenwandao-ux/page-12.webp",
+          "width": 1200,
+          "height": 3060,
+          "alt": "纷玩岛app视觉交互改版升级 · 原作品集第12页"
+        },
+        {
+          "page": 13,
+          "src": "/assets/portfolio/details/fenwandao-ux/page-13.webp",
+          "width": 1200,
+          "height": 1942,
+          "alt": "纷玩岛app视觉交互改版升级 · 原作品集第13页"
+        },
+        {
+          "page": 14,
+          "src": "/assets/portfolio/details/fenwandao-ux/page-14.webp",
+          "width": 1200,
+          "height": 2606,
+          "alt": "纷玩岛app视觉交互改版升级 · 原作品集第14页"
+        },
+        {
+          "page": 15,
+          "src": "/assets/portfolio/details/fenwandao-ux/page-15.webp",
+          "width": 1200,
+          "height": 4077,
+          "alt": "纷玩岛app视觉交互改版升级 · 原作品集第15页"
+        },
+        {
+          "page": 16,
+          "src": "/assets/portfolio/details/fenwandao-ux/page-16.webp",
+          "width": 1200,
+          "height": 3929,
+          "alt": "纷玩岛app视觉交互改版升级 · 原作品集第16页"
+        },
+        {
+          "page": 17,
+          "src": "/assets/portfolio/details/fenwandao-ux/page-17.webp",
+          "width": 1200,
+          "height": 4302,
+          "alt": "纷玩岛app视觉交互改版升级 · 原作品集第17页"
+        },
+        {
+          "page": 18,
+          "src": "/assets/portfolio/details/fenwandao-ux/page-18.webp",
+          "width": 1200,
+          "height": 1551,
+          "alt": "纷玩岛app视觉交互改版升级 · 原作品集第18页"
+        },
+        {
+          "page": 19,
+          "src": "/assets/portfolio/details/fenwandao-ux/page-19.webp",
+          "width": 1200,
+          "height": 2513,
+          "alt": "纷玩岛app视觉交互改版升级 · 原作品集第19页"
+        },
+        {
+          "page": 20,
+          "src": "/assets/portfolio/details/fenwandao-ux/page-20.webp",
+          "width": 1200,
+          "height": 4080,
+          "alt": "纷玩岛app视觉交互改版升级 · 原作品集第20页"
+        },
+        {
+          "page": 21,
+          "src": "/assets/portfolio/details/fenwandao-ux/page-21.webp",
+          "width": 1200,
+          "height": 3139,
+          "alt": "纷玩岛app视觉交互改版升级 · 原作品集第21页"
+        },
+        {
+          "page": 22,
+          "src": "/assets/portfolio/details/fenwandao-ux/page-22.webp",
+          "width": 1200,
+          "height": 3677,
+          "alt": "纷玩岛app视觉交互改版升级 · 原作品集第22页"
+        },
+        {
+          "page": 23,
+          "src": "/assets/portfolio/details/fenwandao-ux/page-23.webp",
+          "width": 1200,
+          "height": 4349,
+          "alt": "纷玩岛app视觉交互改版升级 · 原作品集第23页"
+        },
+        {
+          "page": 24,
+          "src": "/assets/portfolio/details/fenwandao-ux/page-24.webp",
+          "width": 1200,
+          "height": 4224,
+          "alt": "纷玩岛app视觉交互改版升级 · 原作品集第24页"
+        },
+        {
+          "page": 25,
+          "src": "/assets/portfolio/details/fenwandao-ux/page-25.webp",
+          "width": 1200,
+          "height": 2929,
+          "alt": "纷玩岛app视觉交互改版升级 · 原作品集第25页"
+        }
+      ],
+      "sourceMetrics": [
+        {
+          "label": "用户信任感提升",
+          "value": "+36.7%"
+        },
+        {
+          "label": "购票转化率提高",
+          "value": "+16.5%"
+        },
+        {
+          "label": "演出板块月均活跃",
+          "value": "+28.9%"
+        },
+        {
+          "label": "周边商品下单转化",
+          "value": "+14.7%"
+        },
+        {
+          "label": "周边模块点击率",
+          "value": "+32.4%"
+        },
+        {
+          "label": "周边月销售额增长",
+          "value": "+26.3%"
+        }
+      ],
+      "metricsStatus": "copied-from-old-site-not-independently-verified"
+    },
+    {
+      "title": "朴朴超市app运营活动",
+      "subtitle": "Fresh Food Season & BBQ Mini-Game & AIGC",
+      "category": "电商运营 / 3D拟物视觉 / AIGC创意工作流",
+      "tags": [
+        "朴朴鲜食季",
+        "集美食分十亿",
+        "烧了个烤小游戏",
+        "AIGC工作流"
+      ],
+      "year": "2026",
+      "role": "运营视觉设计师 / AIGC流程探索者",
+      "description": "围绕用户活跃提升与鲜食心智强化两大核心，参与朴朴超市大促活动（如“集美食分十亿”、“朴朴烧烤节-烧了个烤小游戏”及“扭扭蛋赢百万计划”）的完整设计。设计活动主视觉、菜谱卡片、3D食材元素及交互弹窗，并同时深度探索AIGC辅助设计流程，对比 WAN 2.7, SEEDREAM 4.5, SD 3 等模型，建立草图转 3D 原型、质感置换、材质迭代的标准 AI 设计工作流。",
+      "challenge": "大促运营活动资产需求庞大且上线周期极短，如何在保持活泼亲和的3D拟物风格与高品质IP感的同时，成倍提高视觉资产生产效率？",
+      "solution": "打造“AIGC标准流程+手绘质感精修”的流水化闭环。通过输入统一草图线稿配合正向提示词提取三维模型，精准分层控制角色造型、毛绒质感与菜谱肌理，建立高效率可复用的 AI 辅助设计工作流。",
+      "tools": [
+        "Figma",
+        "Stable Diffusion",
+        "Midjourney",
+        "Blender",
+        "AIGC Workflow"
+      ],
+      "link": "https://figma.com/@cagwp66",
+      "id": "pupu-operations",
+      "sourceId": "kronos-fintech",
+      "cover": "/assets/portfolio/cover-pupu-operations.webp",
+      "coverWidth": 1200,
+      "coverHeight": 827,
+      "pdf": "/assets/portfolio/pupu-operations-portfolio.pdf",
+      "pdfPageCount": 9,
+      "detailImages": [
+        "/assets/portfolio/details/pupu-operations/page-01.webp",
+        "/assets/portfolio/details/pupu-operations/page-02.webp",
+        "/assets/portfolio/details/pupu-operations/page-03.webp",
+        "/assets/portfolio/details/pupu-operations/page-04.webp",
+        "/assets/portfolio/details/pupu-operations/page-05.webp",
+        "/assets/portfolio/details/pupu-operations/page-06.webp",
+        "/assets/portfolio/details/pupu-operations/page-07.webp",
+        "/assets/portfolio/details/pupu-operations/page-08.webp",
+        "/assets/portfolio/details/pupu-operations/page-09.webp"
+      ],
+      "pages": [
+        {
+          "page": 1,
+          "src": "/assets/portfolio/details/pupu-operations/page-01.webp",
+          "width": 1200,
+          "height": 3215,
+          "alt": "朴朴超市app运营活动 · 原作品集第1页"
+        },
+        {
+          "page": 2,
+          "src": "/assets/portfolio/details/pupu-operations/page-02.webp",
+          "width": 1200,
+          "height": 3192,
+          "alt": "朴朴超市app运营活动 · 原作品集第2页"
+        },
+        {
+          "page": 3,
+          "src": "/assets/portfolio/details/pupu-operations/page-03.webp",
+          "width": 1200,
+          "height": 4114,
+          "alt": "朴朴超市app运营活动 · 原作品集第3页"
+        },
+        {
+          "page": 4,
+          "src": "/assets/portfolio/details/pupu-operations/page-04.webp",
+          "width": 1200,
+          "height": 4006,
+          "alt": "朴朴超市app运营活动 · 原作品集第4页"
+        },
+        {
+          "page": 5,
+          "src": "/assets/portfolio/details/pupu-operations/page-05.webp",
+          "width": 1200,
+          "height": 3060,
+          "alt": "朴朴超市app运营活动 · 原作品集第5页"
+        },
+        {
+          "page": 6,
+          "src": "/assets/portfolio/details/pupu-operations/page-06.webp",
+          "width": 1200,
+          "height": 4515,
+          "alt": "朴朴超市app运营活动 · 原作品集第6页"
+        },
+        {
+          "page": 7,
+          "src": "/assets/portfolio/details/pupu-operations/page-07.webp",
+          "width": 1200,
+          "height": 4482,
+          "alt": "朴朴超市app运营活动 · 原作品集第7页"
+        },
+        {
+          "page": 8,
+          "src": "/assets/portfolio/details/pupu-operations/page-08.webp",
+          "width": 1200,
+          "height": 1571,
+          "alt": "朴朴超市app运营活动 · 原作品集第8页"
+        },
+        {
+          "page": 9,
+          "src": "/assets/portfolio/details/pupu-operations/page-09.webp",
+          "width": 1200,
+          "height": 3820,
+          "alt": "朴朴超市app运营活动 · 原作品集第9页"
+        }
+      ],
+      "sourceMetrics": [
+        {
+          "label": "用户复购意愿",
+          "value": "+42%"
+        },
+        {
+          "label": "视觉资产生产效率",
+          "value": "+300%"
+        },
+        {
+          "label": "活动模块点击率",
+          "value": "+32.4%"
+        }
+      ],
+      "metricsStatus": "copied-from-old-site-not-independently-verified"
+    },
+    {
+      "title": "CHICHI潮玩IP形象",
+      "subtitle": "CHICHI Super World Toy Concept & Extended Brand Assets",
+      "category": "IP角色造型 / 三维视觉 / 商业周边延展",
+      "tags": [
+        "IP角色设计",
+        "超级世界系列",
+        "表情系统",
+        "场景插画",
+        "周边延伸"
+      ],
+      "year": "2026",
+      "role": "主创 IP 视觉设计师",
+      "description": "负责 CHICHI 潮玩 IP 的完整设计流程，包含从前期概念定位、角色造型设计（正视图、侧视图、后视图），到表情系统、超级世界系列展示（日本少女、印度哈罗、美国甜心）以及场景插画（稻田时光、温情沙堆、抓娃娃机）与衍生应用落地，打造具备强大品牌识别度与用户情感归属感的高质感潮玩形象。",
+      "challenge": "如何通过极具辨识度的视觉符号与丰富多彩的世界观，打造能够跨越不同文化与场景、带来温情陪伴感与高商业转化率的潮玩IP？",
+      "solution": "提取专属品牌视觉语言，运用柔和圆润的造型曲率与细腻质感，配合主题场景氛围插画与实体衍生品开发，极大拓展了 IP 在内容传播、品牌周边与情感陪伴场景中的商业价值。",
+      "tools": [
+        "Illustrator",
+        "Photoshop",
+        "Blender",
+        "AIGC 3D"
+      ],
+      "link": "https://figma.com/@cagwp66",
+      "id": "chichi-ip",
+      "sourceId": "zephyr-journal",
+      "cover": "/assets/portfolio/cover-chichi-ip.webp",
+      "coverWidth": 1200,
+      "coverHeight": 917,
+      "pdf": "/assets/portfolio/chichi-ip-portfolio.pdf",
+      "pdfPageCount": 6,
+      "detailImages": [
+        "/assets/portfolio/details/chichi-ip/page-01.webp",
+        "/assets/portfolio/details/chichi-ip/page-02.webp",
+        "/assets/portfolio/details/chichi-ip/page-03.webp",
+        "/assets/portfolio/details/chichi-ip/page-04.webp",
+        "/assets/portfolio/details/chichi-ip/page-05.webp",
+        "/assets/portfolio/details/chichi-ip/page-06.webp"
+      ],
+      "pages": [
+        {
+          "page": 1,
+          "src": "/assets/portfolio/details/chichi-ip/page-01.webp",
+          "width": 1200,
+          "height": 4127,
+          "alt": "CHICHI潮玩IP形象 · 原作品集第1页"
+        },
+        {
+          "page": 2,
+          "src": "/assets/portfolio/details/chichi-ip/page-02.webp",
+          "width": 1200,
+          "height": 1879,
+          "alt": "CHICHI潮玩IP形象 · 原作品集第2页"
+        },
+        {
+          "page": 3,
+          "src": "/assets/portfolio/details/chichi-ip/page-03.webp",
+          "width": 1200,
+          "height": 3773,
+          "alt": "CHICHI潮玩IP形象 · 原作品集第3页"
+        },
+        {
+          "page": 4,
+          "src": "/assets/portfolio/details/chichi-ip/page-04.webp",
+          "width": 1200,
+          "height": 3084,
+          "alt": "CHICHI潮玩IP形象 · 原作品集第4页"
+        },
+        {
+          "page": 5,
+          "src": "/assets/portfolio/details/chichi-ip/page-05.webp",
+          "width": 1200,
+          "height": 3897,
+          "alt": "CHICHI潮玩IP形象 · 原作品集第5页"
+        },
+        {
+          "page": 6,
+          "src": "/assets/portfolio/details/chichi-ip/page-06.webp",
+          "width": 1200,
+          "height": 3645,
+          "alt": "CHICHI潮玩IP形象 · 原作品集第6页"
+        }
+      ],
+      "sourceMetrics": [
+        {
+          "label": "IP全矩阵传播声量",
+          "value": "+180%"
+        },
+        {
+          "label": "衍生周边好评率",
+          "value": "99.5%"
+        },
+        {
+          "label": "场景插画拟真质感",
+          "value": "AIGC 3D"
+        }
+      ],
+      "metricsStatus": "copied-from-old-site-not-independently-verified"
+    }
+  ],
+  "polaroids": [
+    {
+      "id": "card1",
+      "src": "/assets/portfolio/personal-card1.webp",
+      "width": 960,
+      "height": 1280,
+      "caption": "WORK STATION // 01 / XIAMEN",
+      "title": "Xiamen Field Studies",
+      "date": "May 2026",
+      "quote": "“在厦门的数字生活里，我总在调试物理环境与交互画板。努力将海浪般的波形流转，融入界面的轻盈微秒级阻尼和触觉反馈规范中。它重塑了我的排版世界观。”"
+    },
+    {
+      "id": "card2",
+      "src": "/assets/portfolio/personal-card2.webp",
+      "width": 1280,
+      "height": 960,
+      "caption": "MARATHON PERSEVERANCE // 02",
+      "title": "Marathon & UI Dynamics",
+      "date": "Mar 2026",
+      "quote": "“长跑没有捷径，UI设计亦然。42公里跑道锤炼出的专注，能够支撑我以像素级的自律去磨砺那些细微、顺畅的滑屏转场，赋予产品呼吸感。”"
+    },
+    {
+      "id": "card3",
+      "src": "/assets/portfolio/personal-card3.webp",
+      "width": 960,
+      "height": 1440,
+      "caption": "AIGC & IP CONCEPT // 03",
+      "title": "Toy IP Exploration",
+      "date": "Jul 2026",
+      "quote": "“探索 AIGC + Blender 三维创意流，让我能在短周期内孕育出像 CHICHI 这样生动饱满的萌系潮玩，拉近屏幕 and 实物的触感距离，传达情绪治愈价值。”"
+    }
+  ],
+  "gallery": [
+    {
+      "id": "gallery-01",
+      "src": "/assets/portfolio/gallery-01.webp",
+      "width": 900,
+      "height": 1200,
+      "caption": "",
+      "alt": "设计之外 · 个人影像 1"
+    },
+    {
+      "id": "gallery-02",
+      "src": "/assets/portfolio/gallery-02.webp",
+      "width": 674,
+      "height": 1200,
+      "caption": "",
+      "alt": "设计之外 · 个人影像 2"
+    },
+    {
+      "id": "gallery-03",
+      "src": "/assets/portfolio/gallery-03.webp",
+      "width": 674,
+      "height": 1200,
+      "caption": "",
+      "alt": "设计之外 · 个人影像 3"
+    },
+    {
+      "id": "gallery-04",
+      "src": "/assets/portfolio/gallery-04.webp",
+      "width": 897,
+      "height": 1200,
+      "caption": "",
+      "alt": "设计之外 · 个人影像 4"
+    },
+    {
+      "id": "gallery-05",
+      "src": "/assets/portfolio/gallery-05.webp",
+      "width": 900,
+      "height": 1200,
+      "caption": "",
+      "alt": "设计之外 · 个人影像 5"
+    },
+    {
+      "id": "gallery-06",
+      "src": "/assets/portfolio/gallery-06.webp",
+      "width": 799,
+      "height": 1200,
+      "caption": "",
+      "alt": "设计之外 · 个人影像 6"
+    },
+    {
+      "id": "gallery-07",
+      "src": "/assets/portfolio/gallery-07.webp",
+      "width": 800,
+      "height": 1200,
+      "caption": "",
+      "alt": "设计之外 · 个人影像 7"
+    },
+    {
+      "id": "gallery-08",
+      "src": "/assets/portfolio/gallery-08.webp",
+      "width": 900,
+      "height": 1200,
+      "caption": "",
+      "alt": "设计之外 · 个人影像 8"
+    }
+  ],
+  "contact": {
+    "email": "3053470879@qq.com",
+    "wechat": "cagwp66",
+    "phone": "15838269791",
+    "emailHref": "mailto:3053470879@qq.com",
+    "phoneHref": "tel:15838269791",
+    "figma": "https://figma.com/@cagwp66",
+    "formEnabled": false,
+    "formNote": "原站表单仅用前端计时模拟成功，无实际投递依据；迁移版使用真实邮箱、微信与电话。"
+  },
+  "assets": {
+    "mascot": {
+      "src": "/assets/portfolio/chichi-mascot.webp",
+      "width": 784,
+      "height": 1000
+    },
+    "mascotActions": {
+      "confident": {
+        "src": "/assets/portfolio/mascot-confident.webp",
+        "width": 594,
+        "height": 800
+      },
+      "plead": {
+        "src": "/assets/portfolio/mascot-plead.webp",
+        "width": 647,
+        "height": 800
+      },
+      "point": {
+        "src": "/assets/portfolio/mascot-point.webp",
+        "width": 634,
+        "height": 800
+      },
+      "ready": {
+        "src": "/assets/portfolio/mascot-ready.webp",
+        "width": 636,
+        "height": 800
+      },
+      "shrug": {
+        "src": "/assets/portfolio/mascot-shrug.webp",
+        "width": 649,
+        "height": 800
+      },
+      "wave": {
+        "src": "/assets/portfolio/mascot-wave.webp",
+        "width": 601,
+        "height": 800
+      }
+    }
+  },
+  "provenance": {
+    "sourceType": "user-supplied-local-deployment-zip",
+    "sourceArchive": "deploy-6a97c7ad755b7bf26ac41bfd.zip",
+    "sourceBundle": "assets/index-d73ugfzk.js",
+    "networkUsed": false,
+    "dataPolicy": "保留原站个人资料、项目原文及用户素材；排除第三方模板占位图与未经核实的助手生成介绍。",
+    "notes": [
+      "项目原文指标仅放入sourceMetrics，未作为独立核实的业务成果。",
+      "简介公司写作上海纷玩岛文化发展有限公司；履历公司写作上海明辉文化发展有限公司，保留原文差异。",
+      "原站英文七年经验、加密投递提示与模拟表单成功文案不作为真实履历或服务能力迁移。"
+    ]
+  }
+}
