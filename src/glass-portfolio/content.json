@@ -4,14 +4,20 @@
     "name": "郭文鹏",
     "nameEn": "GUO WENPENG",
     "title": "体验设计师",
-    "titleEn": "EXPERIENCE DESIGNER • CREATIVE DIRECTOR",
+    "titleEn": "EXPERIENCE DESIGNER",
     "loadingTitle": "UI/UX & AIGC DESIGNER",
-    "intro": "你好，我是郭文鹏。专注体验设计，探索视觉、交互与 AIGC 创意融合，以及坚持对 AI Coding 的不断探索，长跑培养了我的坚持与耐心，我始终相信，出色的设计，离不开长久不断的打磨。",
-    "bio": "我目前就读于双一流、211重点院校——福州大学产品设计专业。我热爱将扎实的交互人机理论、三维概念插画、严密的设计组件规范，与最新的 AI 辅助创作工具完美结合。我曾在知名票务平台上海纷玩岛文化发展有限公司深度参与核心体验设计，用极具张力的视觉和丝滑微操动效为产品赋予独特的商业价值。",
+    "location": "福建厦门",
+    "graduation": "2028 届",
+    "heroSummary": "交互体验、运营视觉与 AIGC 创作。",
+    "intro": "我在福州大学读产品设计，关注产品体验和运营视觉，也用 AIGC 与 AI Coding 制作素材、验证界面与交互方案。",
+    "bio": "设计之外，我喜欢跑马拉松和骑行。",
     "disciplines": [
       "交互设计",
-      "运营视觉",
-      "AI Coding"
+      "UI 设计",
+      "运营设计",
+      "IP 设计",
+      "AIGC",
+      "视觉设计"
     ],
     "tools": [
       "Figma",
@@ -105,12 +111,19 @@
   },
   "experience": [
     {
+      "id": "exp-kuaishou",
+      "company": "北京快手科技有限公司",
+      "role": "电商运营视觉设计实习",
+      "period": "2026.10 - 2026.11",
+      "description": "参与快手电商双 11，负责视觉模板设计、活动会场搭建和上线交付。参与内部 AI 设计平台「斑马」的体验测试并提出交互优化建议。"
+    },
+    {
       "id": "exp-1",
-      "company": "上海明辉文化发展有限公司",
+      "company": "上海名辉文化发展有限公司",
       "companyEn": "Shanghai Minghui Culture Development Co., Ltd.",
       "role": "UI 实习生 (UI Design Intern)",
-      "period": "2026.05 - 2026.08 / 上海",
-      "description": "参与纷玩岛 App 核心页面 UI 设计与迭代，同时参与设计规范整理、组件库维护以及研发交付跟进，推动设计方案高质量落地。",
+      "period": "2026.05 - 2026.10",
+      "description": "负责纷玩岛 App 核心页面的 UI 设计与迭代，参与购票链路优化、设计规范整理、组件库维护和研发交付。",
       "achievements": [
         "负责 App 核心页面的 UI 设计与迭代，通过优化信息层级、提升内容展示效率及完善视觉规范，推动设计方案高质量落地。",
         "参与设计规范整理、组件库维护以及研发交付跟进，确保界面高保真还原。",
@@ -125,12 +138,19 @@
       ]
     },
     {
+      "id": "exp-pupu",
+      "company": "朴朴科技有限公司",
+      "role": "运营视觉设计实习",
+      "period": "2026.02 - 2026.04",
+      "description": "负责朴朴超市 App 的活动页面、菜谱卡片及食材素材设计，并将 AIGC 应用于运营素材制作。"
+    },
+    {
       "id": "exp-2",
-      "company": "福州大学 (双一流211重点高校)",
+      "company": "福州大学",
       "companyEn": "Fuzhou University • Product Design",
-      "role": "产品设计专业本科 (B.A. in Product Design)",
-      "period": "2024.09 - 2028.06 / 福建",
-      "description": "就读于双一流、211重点院校——福州大学产品设计专业。学习扎实的产品设计、交互系统与视觉传达理论，同时结合 AI Coding 工具实践与 AIGC 辅助设计工作流。",
+      "role": "产品设计专业本科",
+      "period": "2024.09 - 2028.06",
+      "description": "学习产品设计、人机工程学、交互设计与视觉传达，探索 AIGC 和 AI Coding 在设计中的应用。",
       "achievements": [
         "修读产品设计、人机工程学、交互设计与视觉传达课程，构建严密的设计逻辑与美学素养。",
         "AI Coding 实践：利用 AI Coding 工具辅助完成前端页面开发与交互效果实现，快速验证 UI 设计方案，缩短设计与开发之间的沟通成本。",

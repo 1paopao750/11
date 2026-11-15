@@ -8,14 +8,20 @@ var content_default = {
     name: "\u90ED\u6587\u9E4F",
     nameEn: "GUO WENPENG",
     title: "\u4F53\u9A8C\u8BBE\u8BA1\u5E08",
-    titleEn: "EXPERIENCE DESIGNER \u2022 CREATIVE DIRECTOR",
+    titleEn: "EXPERIENCE DESIGNER",
     loadingTitle: "UI/UX & AIGC DESIGNER",
-    intro: "\u4F60\u597D\uFF0C\u6211\u662F\u90ED\u6587\u9E4F\u3002\u4E13\u6CE8\u4F53\u9A8C\u8BBE\u8BA1\uFF0C\u63A2\u7D22\u89C6\u89C9\u3001\u4EA4\u4E92\u4E0E AIGC \u521B\u610F\u878D\u5408\uFF0C\u4EE5\u53CA\u575A\u6301\u5BF9 AI Coding \u7684\u4E0D\u65AD\u63A2\u7D22\uFF0C\u957F\u8DD1\u57F9\u517B\u4E86\u6211\u7684\u575A\u6301\u4E0E\u8010\u5FC3\uFF0C\u6211\u59CB\u7EC8\u76F8\u4FE1\uFF0C\u51FA\u8272\u7684\u8BBE\u8BA1\uFF0C\u79BB\u4E0D\u5F00\u957F\u4E45\u4E0D\u65AD\u7684\u6253\u78E8\u3002",
-    bio: "\u6211\u76EE\u524D\u5C31\u8BFB\u4E8E\u53CC\u4E00\u6D41\u3001211\u91CD\u70B9\u9662\u6821\u2014\u2014\u798F\u5DDE\u5927\u5B66\u4EA7\u54C1\u8BBE\u8BA1\u4E13\u4E1A\u3002\u6211\u70ED\u7231\u5C06\u624E\u5B9E\u7684\u4EA4\u4E92\u4EBA\u673A\u7406\u8BBA\u3001\u4E09\u7EF4\u6982\u5FF5\u63D2\u753B\u3001\u4E25\u5BC6\u7684\u8BBE\u8BA1\u7EC4\u4EF6\u89C4\u8303\uFF0C\u4E0E\u6700\u65B0\u7684 AI \u8F85\u52A9\u521B\u4F5C\u5DE5\u5177\u5B8C\u7F8E\u7ED3\u5408\u3002\u6211\u66FE\u5728\u77E5\u540D\u7968\u52A1\u5E73\u53F0\u4E0A\u6D77\u7EB7\u73A9\u5C9B\u6587\u5316\u53D1\u5C55\u6709\u9650\u516C\u53F8\u6DF1\u5EA6\u53C2\u4E0E\u6838\u5FC3\u4F53\u9A8C\u8BBE\u8BA1\uFF0C\u7528\u6781\u5177\u5F20\u529B\u7684\u89C6\u89C9\u548C\u4E1D\u6ED1\u5FAE\u64CD\u52A8\u6548\u4E3A\u4EA7\u54C1\u8D4B\u4E88\u72EC\u7279\u7684\u5546\u4E1A\u4EF7\u503C\u3002",
+    location: "\u798F\u5EFA\u53A6\u95E8",
+    graduation: "2028 \u5C4A",
+    heroSummary: "\u4EA4\u4E92\u4F53\u9A8C\u3001\u8FD0\u8425\u89C6\u89C9\u4E0E AIGC \u521B\u4F5C\u3002",
+    intro: "\u6211\u5728\u798F\u5DDE\u5927\u5B66\u8BFB\u4EA7\u54C1\u8BBE\u8BA1\uFF0C\u5173\u6CE8\u4EA7\u54C1\u4F53\u9A8C\u548C\u8FD0\u8425\u89C6\u89C9\uFF0C\u4E5F\u7528 AIGC \u4E0E AI Coding \u5236\u4F5C\u7D20\u6750\u3001\u9A8C\u8BC1\u754C\u9762\u4E0E\u4EA4\u4E92\u65B9\u6848\u3002",
+    bio: "\u8BBE\u8BA1\u4E4B\u5916\uFF0C\u6211\u559C\u6B22\u8DD1\u9A6C\u62C9\u677E\u548C\u9A91\u884C\u3002",
     disciplines: [
       "\u4EA4\u4E92\u8BBE\u8BA1",
-      "\u8FD0\u8425\u89C6\u89C9",
-      "AI Coding"
+      "UI \u8BBE\u8BA1",
+      "\u8FD0\u8425\u8BBE\u8BA1",
+      "IP \u8BBE\u8BA1",
+      "AIGC",
+      "\u89C6\u89C9\u8BBE\u8BA1"
     ],
     tools: [
       "Figma",
@@ -109,12 +115,19 @@ var content_default = {
   },
   experience: [
     {
+      id: "exp-kuaishou",
+      company: "\u5317\u4EAC\u5FEB\u624B\u79D1\u6280\u6709\u9650\u516C\u53F8",
+      role: "\u7535\u5546\u8FD0\u8425\u89C6\u89C9\u8BBE\u8BA1\u5B9E\u4E60",
+      period: "2026.10 - 2026.11",
+      description: "\u53C2\u4E0E\u5FEB\u624B\u7535\u5546\u53CC 11\uFF0C\u8D1F\u8D23\u89C6\u89C9\u6A21\u677F\u8BBE\u8BA1\u3001\u6D3B\u52A8\u4F1A\u573A\u642D\u5EFA\u548C\u4E0A\u7EBF\u4EA4\u4ED8\u3002\u53C2\u4E0E\u5185\u90E8 AI \u8BBE\u8BA1\u5E73\u53F0\u300C\u6591\u9A6C\u300D\u7684\u4F53\u9A8C\u6D4B\u8BD5\u5E76\u63D0\u51FA\u4EA4\u4E92\u4F18\u5316\u5EFA\u8BAE\u3002"
+    },
+    {
       id: "exp-1",
-      company: "\u4E0A\u6D77\u660E\u8F89\u6587\u5316\u53D1\u5C55\u6709\u9650\u516C\u53F8",
+      company: "\u4E0A\u6D77\u540D\u8F89\u6587\u5316\u53D1\u5C55\u6709\u9650\u516C\u53F8",
       companyEn: "Shanghai Minghui Culture Development Co., Ltd.",
       role: "UI \u5B9E\u4E60\u751F (UI Design Intern)",
-      period: "2026.05 - 2026.08 / \u4E0A\u6D77",
-      description: "\u53C2\u4E0E\u7EB7\u73A9\u5C9B App \u6838\u5FC3\u9875\u9762 UI \u8BBE\u8BA1\u4E0E\u8FED\u4EE3\uFF0C\u540C\u65F6\u53C2\u4E0E\u8BBE\u8BA1\u89C4\u8303\u6574\u7406\u3001\u7EC4\u4EF6\u5E93\u7EF4\u62A4\u4EE5\u53CA\u7814\u53D1\u4EA4\u4ED8\u8DDF\u8FDB\uFF0C\u63A8\u52A8\u8BBE\u8BA1\u65B9\u6848\u9AD8\u8D28\u91CF\u843D\u5730\u3002",
+      period: "2026.05 - 2026.10",
+      description: "\u8D1F\u8D23\u7EB7\u73A9\u5C9B App \u6838\u5FC3\u9875\u9762\u7684 UI \u8BBE\u8BA1\u4E0E\u8FED\u4EE3\uFF0C\u53C2\u4E0E\u8D2D\u7968\u94FE\u8DEF\u4F18\u5316\u3001\u8BBE\u8BA1\u89C4\u8303\u6574\u7406\u3001\u7EC4\u4EF6\u5E93\u7EF4\u62A4\u548C\u7814\u53D1\u4EA4\u4ED8\u3002",
       achievements: [
         "\u8D1F\u8D23 App \u6838\u5FC3\u9875\u9762\u7684 UI \u8BBE\u8BA1\u4E0E\u8FED\u4EE3\uFF0C\u901A\u8FC7\u4F18\u5316\u4FE1\u606F\u5C42\u7EA7\u3001\u63D0\u5347\u5185\u5BB9\u5C55\u793A\u6548\u7387\u53CA\u5B8C\u5584\u89C6\u89C9\u89C4\u8303\uFF0C\u63A8\u52A8\u8BBE\u8BA1\u65B9\u6848\u9AD8\u8D28\u91CF\u843D\u5730\u3002",
         "\u53C2\u4E0E\u8BBE\u8BA1\u89C4\u8303\u6574\u7406\u3001\u7EC4\u4EF6\u5E93\u7EF4\u62A4\u4EE5\u53CA\u7814\u53D1\u4EA4\u4ED8\u8DDF\u8FDB\uFF0C\u786E\u4FDD\u754C\u9762\u9AD8\u4FDD\u771F\u8FD8\u539F\u3002",
@@ -129,12 +142,19 @@ var content_default = {
       ]
     },
     {
+      id: "exp-pupu",
+      company: "\u6734\u6734\u79D1\u6280\u6709\u9650\u516C\u53F8",
+      role: "\u8FD0\u8425\u89C6\u89C9\u8BBE\u8BA1\u5B9E\u4E60",
+      period: "2026.02 - 2026.04",
+      description: "\u8D1F\u8D23\u6734\u6734\u8D85\u5E02 App \u7684\u6D3B\u52A8\u9875\u9762\u3001\u83DC\u8C31\u5361\u7247\u53CA\u98DF\u6750\u7D20\u6750\u8BBE\u8BA1\uFF0C\u5E76\u5C06 AIGC \u5E94\u7528\u4E8E\u8FD0\u8425\u7D20\u6750\u5236\u4F5C\u3002"
+    },
+    {
       id: "exp-2",
-      company: "\u798F\u5DDE\u5927\u5B66 (\u53CC\u4E00\u6D41211\u91CD\u70B9\u9AD8\u6821)",
+      company: "\u798F\u5DDE\u5927\u5B66",
       companyEn: "Fuzhou University \u2022 Product Design",
-      role: "\u4EA7\u54C1\u8BBE\u8BA1\u4E13\u4E1A\u672C\u79D1 (B.A. in Product Design)",
-      period: "2024.09 - 2028.06 / \u798F\u5EFA",
-      description: "\u5C31\u8BFB\u4E8E\u53CC\u4E00\u6D41\u3001211\u91CD\u70B9\u9662\u6821\u2014\u2014\u798F\u5DDE\u5927\u5B66\u4EA7\u54C1\u8BBE\u8BA1\u4E13\u4E1A\u3002\u5B66\u4E60\u624E\u5B9E\u7684\u4EA7\u54C1\u8BBE\u8BA1\u3001\u4EA4\u4E92\u7CFB\u7EDF\u4E0E\u89C6\u89C9\u4F20\u8FBE\u7406\u8BBA\uFF0C\u540C\u65F6\u7ED3\u5408 AI Coding \u5DE5\u5177\u5B9E\u8DF5\u4E0E AIGC \u8F85\u52A9\u8BBE\u8BA1\u5DE5\u4F5C\u6D41\u3002",
+      role: "\u4EA7\u54C1\u8BBE\u8BA1\u4E13\u4E1A\u672C\u79D1",
+      period: "2024.09 - 2028.06",
+      description: "\u5B66\u4E60\u4EA7\u54C1\u8BBE\u8BA1\u3001\u4EBA\u673A\u5DE5\u7A0B\u5B66\u3001\u4EA4\u4E92\u8BBE\u8BA1\u4E0E\u89C6\u89C9\u4F20\u8FBE\uFF0C\u63A2\u7D22 AIGC \u548C AI Coding \u5728\u8BBE\u8BA1\u4E2D\u7684\u5E94\u7528\u3002",
       achievements: [
         "\u4FEE\u8BFB\u4EA7\u54C1\u8BBE\u8BA1\u3001\u4EBA\u673A\u5DE5\u7A0B\u5B66\u3001\u4EA4\u4E92\u8BBE\u8BA1\u4E0E\u89C6\u89C9\u4F20\u8FBE\u8BFE\u7A0B\uFF0C\u6784\u5EFA\u4E25\u5BC6\u7684\u8BBE\u8BA1\u903B\u8F91\u4E0E\u7F8E\u5B66\u7D20\u517B\u3002",
         "AI Coding \u5B9E\u8DF5\uFF1A\u5229\u7528 AI Coding \u5DE5\u5177\u8F85\u52A9\u5B8C\u6210\u524D\u7AEF\u9875\u9762\u5F00\u53D1\u4E0E\u4EA4\u4E92\u6548\u679C\u5B9E\u73B0\uFF0C\u5FEB\u901F\u9A8C\u8BC1 UI \u8BBE\u8BA1\u65B9\u6848\uFF0C\u7F29\u77ED\u8BBE\u8BA1\u4E0E\u5F00\u53D1\u4E4B\u95F4\u7684\u6C9F\u901A\u6210\u672C\u3002",
@@ -795,6 +815,7 @@ var content_default = {
 };
 
 // src/glass-portfolio/native.jsx
+var { profile } = content_default;
 var chapters = [
   { handle: "sidekick", title: "\u5173\u4E8E\u6211", en: "About me", kind: "about", copy: "\u4F53\u9A8C\u8BBE\u8BA1\u3001\u89C6\u89C9\u8868\u8FBE\u4E0E AIGC \u521B\u610F\u3002" },
   { handle: "agentic", title: "\u7EB7\u73A9\u5C9B", en: "Selected work / 01", project: 0, copy: "\u4ECE\u89C2\u6F14\u9700\u6C42\u51FA\u53D1\uFF0C\u91CD\u65B0\u68B3\u7406\u79FB\u52A8\u7AEF\u89C6\u89C9\u4E0E\u4EA4\u4E92\u4F53\u9A8C\u3002" },
@@ -847,10 +868,10 @@ function PortfolioHeader({ getLenis }) {
   return /* @__PURE__ */ h.createElement("header", { className: "gp-header" }, /* @__PURE__ */ h.createElement("a", { className: "gp-brand", href: "#intro", onClick: (e) => scrollLink("intro", getLenis, e) }, "GUO WENPENG ", /* @__PURE__ */ h.createElement("span", null, "/ \u4F53\u9A8C\u8BBE\u8BA1\u5E08")), /* @__PURE__ */ h.createElement("nav", { className: "gp-header-nav", "aria-label": "\u4F5C\u54C1\u96C6\u5BFC\u822A" }, links.map(([id, label]) => /* @__PURE__ */ h.createElement("a", { key: id, href: `#${id}`, onClick: (e) => scrollLink(id, getLenis, e) }, label)), /* @__PURE__ */ h.createElement("a", { className: "gp-contact", href: "#contact", onClick: (e) => scrollLink("contact", getLenis, e) }, "\u8054\u7CFB\u6211")));
 }
 function PortfolioHero({ getLenis }) {
-  return /* @__PURE__ */ h.createElement("div", { className: "gp-hero-caption", id: "intro" }, /* @__PURE__ */ h.createElement("div", { className: "gp-hero-profile gp-glass" }, /* @__PURE__ */ h.createElement("p", { className: "gp-kicker" }, "PROFILE / \u4E2A\u4EBA\u7B80\u4ECB"), /* @__PURE__ */ h.createElement("h1", null, "\u90ED\u6587\u9E4F", /* @__PURE__ */ h.createElement("span", null, "\u4F53\u9A8C\u8BBE\u8BA1\u5E08")), /* @__PURE__ */ h.createElement("p", null, "\u63A2\u7D22\u89C6\u89C9\u3001\u4EA4\u4E92\u4E0E AIGC \u521B\u610F\u878D\u5408\u3002"), /* @__PURE__ */ h.createElement("div", { className: "gp-hero-facts" }, /* @__PURE__ */ h.createElement("span", null, "FUZHOU \xB7 SHANGHAI"), /* @__PURE__ */ h.createElement("span", null, "UI / UX \xB7 AIGC"))), /* @__PURE__ */ h.createElement("a", { className: "gp-scroll-link", href: "#sidekick", onClick: (e) => scrollLink("sidekick", getLenis, e) }, "\u5411\u4E0B\u63A2\u7D22 ", /* @__PURE__ */ h.createElement("span", null, "SCROLL TO EXPLORE")));
+  return /* @__PURE__ */ h.createElement("div", { className: "gp-hero-caption", id: "intro" }, /* @__PURE__ */ h.createElement("div", { className: "gp-hero-profile gp-glass" }, /* @__PURE__ */ h.createElement("p", { className: "gp-kicker" }, "PROFILE / \u4E2A\u4EBA\u7B80\u4ECB"), /* @__PURE__ */ h.createElement("h1", null, profile.name, /* @__PURE__ */ h.createElement("span", null, profile.title)), /* @__PURE__ */ h.createElement("p", null, profile.heroSummary), /* @__PURE__ */ h.createElement("div", { className: "gp-hero-facts" }, /* @__PURE__ */ h.createElement("span", null, "\u73B0\u5C45", profile.location), /* @__PURE__ */ h.createElement("span", null, "\u798F\u5DDE\u5927\u5B66 \xB7 ", profile.graduation))), /* @__PURE__ */ h.createElement("a", { className: "gp-scroll-link", href: "#sidekick", onClick: (e) => scrollLink("sidekick", getLenis, e) }, "\u5411\u4E0B\u63A2\u7D22 ", /* @__PURE__ */ h.createElement("span", null, "SCROLL TO EXPLORE")));
 }
 function About() {
-  return /* @__PURE__ */ h.createElement("article", { className: "gp-glass gp-about-grid", id: "experience" }, /* @__PURE__ */ h.createElement("div", { className: "gp-profile" }, /* @__PURE__ */ h.createElement("p", { className: "gp-kicker" }, "INTRODUCTION / \u4E2A\u4EBA\u4ECB\u7ECD"), /* @__PURE__ */ h.createElement("h2", null, "\u4F60\u597D\uFF0C\u6211\u662F\u90ED\u6587\u9E4F\u3002"), /* @__PURE__ */ h.createElement("p", { className: "gp-lead" }, "\u4E13\u6CE8\u4F53\u9A8C\u8BBE\u8BA1\uFF0C\u63A2\u7D22\u89C6\u89C9\u3001\u4EA4\u4E92\u4E0E AIGC \u521B\u610F\u878D\u5408\uFF0C\u4EE5\u53CA\u575A\u6301\u5BF9 AI Coding \u7684\u4E0D\u65AD\u63A2\u7D22\u3002"), /* @__PURE__ */ h.createElement("p", null, "\u957F\u8DD1\u57F9\u517B\u4E86\u6211\u7684\u575A\u6301\u4E0E\u8010\u5FC3\u3002\u6211\u59CB\u7EC8\u76F8\u4FE1\uFF0C\u51FA\u8272\u7684\u8BBE\u8BA1\uFF0C\u79BB\u4E0D\u5F00\u957F\u4E45\u4E0D\u65AD\u7684\u6253\u78E8\u3002"), /* @__PURE__ */ h.createElement("div", { className: "gp-tags" }, content_default.profile.disciplines.map((x) => /* @__PURE__ */ h.createElement("span", { key: x }, x))), /* @__PURE__ */ h.createElement("p", { className: "gp-tools" }, content_default.profile.tools.join(" / "))), /* @__PURE__ */ h.createElement("div", { className: "gp-resume" }, /* @__PURE__ */ h.createElement("p", { className: "gp-kicker" }, "EXPERIENCE / \u5C65\u5386"), content_default.experience.map((x, i) => /* @__PURE__ */ h.createElement("div", { key: x.id, className: "gp-resume-row" }, /* @__PURE__ */ h.createElement("time", null, x.period), /* @__PURE__ */ h.createElement("h3", null, i === 1 ? "\u798F\u5DDE\u5927\u5B66" : x.company), /* @__PURE__ */ h.createElement("p", { className: "gp-resume-role" }, i === 1 ? "\u4EA7\u54C1\u8BBE\u8BA1\u4E13\u4E1A\u672C\u79D1" : x.role), /* @__PURE__ */ h.createElement("p", null, i === 0 ? "\u53C2\u4E0E\u7EB7\u73A9\u5C9B App \u6838\u5FC3\u9875\u9762 UI \u8BBE\u8BA1\u4E0E\u8FED\u4EE3\uFF0C\u53C2\u4E0E\u8BBE\u8BA1\u89C4\u8303\u6574\u7406\u3001\u7EC4\u4EF6\u5E93\u7EF4\u62A4\u4EE5\u53CA\u7814\u53D1\u4EA4\u4ED8\u8DDF\u8FDB\u3002" : "\u5B66\u4E60\u4EA7\u54C1\u8BBE\u8BA1\u3001\u4EBA\u673A\u5DE5\u7A0B\u5B66\u3001\u4EA4\u4E92\u8BBE\u8BA1\u4E0E\u89C6\u89C9\u4F20\u8FBE\uFF0C\u63A2\u7D22 AI Coding \u4E0E AIGC \u8F85\u52A9\u8BBE\u8BA1\u5DE5\u4F5C\u6D41\u3002")))));
+  return /* @__PURE__ */ h.createElement("article", { className: "gp-glass gp-about-grid", id: "experience" }, /* @__PURE__ */ h.createElement("div", { className: "gp-profile" }, /* @__PURE__ */ h.createElement("p", { className: "gp-kicker" }, "INTRODUCTION / \u4E2A\u4EBA\u4ECB\u7ECD"), /* @__PURE__ */ h.createElement("h2", null, "\u4F60\u597D\uFF0C\u6211\u662F", profile.name, "\u3002"), /* @__PURE__ */ h.createElement("p", { className: "gp-lead" }, profile.intro), /* @__PURE__ */ h.createElement("p", null, profile.bio), /* @__PURE__ */ h.createElement("div", { className: "gp-tags" }, profile.disciplines.map((x) => /* @__PURE__ */ h.createElement("span", { key: x }, x))), /* @__PURE__ */ h.createElement("p", { className: "gp-tools" }, profile.tools.join(" / "))), /* @__PURE__ */ h.createElement("div", { className: "gp-resume" }, /* @__PURE__ */ h.createElement("p", { className: "gp-kicker" }, "EXPERIENCE / \u5C65\u5386"), content_default.experience.map((entry) => /* @__PURE__ */ h.createElement("div", { key: entry.id, className: "gp-resume-row" }, /* @__PURE__ */ h.createElement("time", null, entry.period), /* @__PURE__ */ h.createElement("h3", null, entry.company), /* @__PURE__ */ h.createElement("p", { className: "gp-resume-role" }, entry.role), /* @__PURE__ */ h.createElement("p", null, entry.description)))));
 }
 var summaries = [
   "\u805A\u7126\u73B0\u573A\u6587\u5A31\u4E0E\u6DF1\u5EA6\u89C2\u6F14\u9700\u6C42\uFF0C\u9488\u5BF9\u7EB7\u73A9\u5C9B App \u5C55\u5F00\u7684\u5168\u5C40\u89C6\u89C9\u4EA4\u4E92\u6539\u7248\u5347\u7EA7\u3002",

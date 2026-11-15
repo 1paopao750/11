@@ -5,7 +5,7 @@
   "canonical": "https://1paopao750.github.io/11/editions/winter2026/",
   "appRoute": "/editions/winter2026",
   "resourceFiles": 421,
-  "resourceBytes": 188830556,
+  "resourceBytes": 188829589,
   "mappedRemoteAssets": 283,
   "files": [
     {
@@ -715,8 +715,8 @@
     },
     {
       "path": "portfolio/native.js",
-      "bytes": 53187,
-      "sha256": "1ceeba1ad863f264f2af1b120c6fcdb3a6bb480723af50c5c8e4b86a16f2f64a"
+      "bytes": 52220,
+      "sha256": "d7c8e8ae8b7d3dfd477f5e21a80adb21b8223992345752a4a699168572453001"
     },
     {
       "path": "scene-assets/00266f626d2f/ed8e777bc20f4f0d8e5591ec84e5432b.webm",

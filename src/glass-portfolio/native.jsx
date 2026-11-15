@@ -5,6 +5,8 @@
 import { r as h } from '../native-client/components-BdJai906.js';
 import content from './content.json';
 
+const { profile } = content;
+
 const chapters = [
   { handle: 'sidekick', title: '关于我', en: 'About me', kind: 'about', copy: '体验设计、视觉表达与 AIGC 创意。' },
   { handle: 'agentic', title: '纷玩岛', en: 'Selected work / 01', project: 0, copy: '从观演需求出发，重新梳理移动端视觉与交互体验。' },
@@ -61,9 +63,9 @@ export function PortfolioHero({ getLenis }) {
   return <div className="gp-hero-caption" id="intro">
     <div className="gp-hero-profile gp-glass">
       <p className="gp-kicker">PROFILE / 个人简介</p>
-      <h1>郭文鹏<span>体验设计师</span></h1>
-      <p>探索视觉、交互与 AIGC 创意融合。</p>
-      <div className="gp-hero-facts"><span>FUZHOU · SHANGHAI</span><span>UI / UX · AIGC</span></div>
+      <h1>{profile.name}<span>{profile.title}</span></h1>
+      <p>{profile.heroSummary}</p>
+      <div className="gp-hero-facts"><span>现居{profile.location}</span><span>福州大学 · {profile.graduation}</span></div>
     </div>
     <a className="gp-scroll-link" href="#sidekick" onClick={e => scrollLink('sidekick',getLenis,e)}>向下探索 <span>SCROLL TO EXPLORE</span></a>
   </div>;
@@ -73,14 +75,19 @@ function About() {
   return <article className="gp-glass gp-about-grid" id="experience">
     <div className="gp-profile">
       <p className="gp-kicker">INTRODUCTION / 个人介绍</p>
-      <h2>你好，我是郭文鹏。</h2>
-      <p className="gp-lead">专注体验设计，探索视觉、交互与 AIGC 创意融合，以及坚持对 AI Coding 的不断探索。</p>
-      <p>长跑培养了我的坚持与耐心。我始终相信，出色的设计，离不开长久不断的打磨。</p>
-      <div className="gp-tags">{content.profile.disciplines.map(x => <span key={x}>{x}</span>)}</div>
-      <p className="gp-tools">{content.profile.tools.join(' / ')}</p>
+      <h2>你好，我是{profile.name}。</h2>
+      <p className="gp-lead">{profile.intro}</p>
+      <p>{profile.bio}</p>
+      <div className="gp-tags">{profile.disciplines.map(x => <span key={x}>{x}</span>)}</div>
+      <p className="gp-tools">{profile.tools.join(' / ')}</p>
     </div>
     <div className="gp-resume"><p className="gp-kicker">EXPERIENCE / 履历</p>
-      {content.experience.map((x,i) => <div key={x.id} className="gp-resume-row"><time>{x.period}</time><h3>{i === 1 ? '福州大学' : x.company}</h3><p className="gp-resume-role">{i === 1 ? '产品设计专业本科' : x.role}</p><p>{i === 0 ? '参与纷玩岛 App 核心页面 UI 设计与迭代，参与设计规范整理、组件库维护以及研发交付跟进。' : '学习产品设计、人机工程学、交互设计与视觉传达，探索 AI Coding 与 AIGC 辅助设计工作流。'}</p></div>)}
+      {content.experience.map(entry => <div key={entry.id} className="gp-resume-row">
+        <time>{entry.period}</time>
+        <h3>{entry.company}</h3>
+        <p className="gp-resume-role">{entry.role}</p>
+        <p>{entry.description}</p>
+      </div>)}
     </div>
   </article>;
 }
