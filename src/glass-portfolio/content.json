@@ -426,7 +426,32 @@
           "value": "+26.3%"
         }
       ],
-      "metricsStatus": "copied-from-old-site-not-independently-verified"
+      "metricsStatus": "copied-from-old-site-not-independently-verified",
+      "summary": "聚焦现场文娱与深度观演需求，针对纷玩岛 App 展开的全局视觉交互改版升级。"
+    },
+    {
+      "id": "kuaishou-double11",
+      "title": "快手电商双11运营视觉设计",
+      "subtitle": "Kuaishou E-commerce Double 11 Campaign",
+      "category": "电商运营 / 活动会场 / 视觉模板",
+      "tags": [
+        "活动会场",
+        "宣发模板",
+        "B 端案例",
+        "AI 工作流"
+      ],
+      "role": "运营视觉设计",
+      "summary": "围绕快手电商双 11，参与活动会场、宣发模板及商家与达人案例的视觉设计，并探索可复用的 AI 设计工作流。",
+      "description": "围绕快手电商双 11，设计老铁晒单活动主会场及抽奖任务模块，延展外宣海报、直播日历、货盘榜单、大促模板和商家与达人案例，并梳理设计文件转换与 AI 人像精修流程。",
+      "tools": [
+        "Figma"
+      ],
+      "cover": "/assets/portfolio/cover-kuaishou-double11.jpg",
+      "coverWidth": 1571,
+      "coverHeight": 1600,
+      "pdf": "/assets/portfolio/kuaishou-double11-portfolio.pdf",
+      "pdfPageCount": 4,
+      "pages": []
     },
     {
       "title": "朴朴超市app运营活动",
@@ -548,105 +573,8 @@
           "value": "+32.4%"
         }
       ],
-      "metricsStatus": "copied-from-old-site-not-independently-verified"
-    },
-    {
-      "title": "CHICHI潮玩IP形象",
-      "subtitle": "CHICHI Super World Toy Concept & Extended Brand Assets",
-      "category": "IP角色造型 / 三维视觉 / 商业周边延展",
-      "tags": [
-        "IP角色设计",
-        "超级世界系列",
-        "表情系统",
-        "场景插画",
-        "周边延伸"
-      ],
-      "year": "2026",
-      "role": "主创 IP 视觉设计师",
-      "description": "负责 CHICHI 潮玩 IP 的完整设计流程，包含从前期概念定位、角色造型设计（正视图、侧视图、后视图），到表情系统、超级世界系列展示（日本少女、印度哈罗、美国甜心）以及场景插画（稻田时光、温情沙堆、抓娃娃机）与衍生应用落地，打造具备强大品牌识别度与用户情感归属感的高质感潮玩形象。",
-      "challenge": "如何通过极具辨识度的视觉符号与丰富多彩的世界观，打造能够跨越不同文化与场景、带来温情陪伴感与高商业转化率的潮玩IP？",
-      "solution": "提取专属品牌视觉语言，运用柔和圆润的造型曲率与细腻质感，配合主题场景氛围插画与实体衍生品开发，极大拓展了 IP 在内容传播、品牌周边与情感陪伴场景中的商业价值。",
-      "tools": [
-        "Illustrator",
-        "Photoshop",
-        "Blender",
-        "AIGC 3D"
-      ],
-      "link": "https://figma.com/@cagwp66",
-      "id": "chichi-ip",
-      "sourceId": "zephyr-journal",
-      "cover": "/assets/portfolio/cover-chichi-ip.webp",
-      "coverWidth": 1200,
-      "coverHeight": 917,
-      "pdf": "/assets/portfolio/chichi-ip-portfolio.pdf",
-      "pdfPageCount": 6,
-      "detailImages": [
-        "/assets/portfolio/details/chichi-ip/page-01.webp",
-        "/assets/portfolio/details/chichi-ip/page-02.webp",
-        "/assets/portfolio/details/chichi-ip/page-03.webp",
-        "/assets/portfolio/details/chichi-ip/page-04.webp",
-        "/assets/portfolio/details/chichi-ip/page-05.webp",
-        "/assets/portfolio/details/chichi-ip/page-06.webp"
-      ],
-      "pages": [
-        {
-          "page": 1,
-          "src": "/assets/portfolio/details/chichi-ip/page-01.webp",
-          "width": 1200,
-          "height": 4127,
-          "alt": "CHICHI潮玩IP形象 · 原作品集第1页"
-        },
-        {
-          "page": 2,
-          "src": "/assets/portfolio/details/chichi-ip/page-02.webp",
-          "width": 1200,
-          "height": 1879,
-          "alt": "CHICHI潮玩IP形象 · 原作品集第2页"
-        },
-        {
-          "page": 3,
-          "src": "/assets/portfolio/details/chichi-ip/page-03.webp",
-          "width": 1200,
-          "height": 3773,
-          "alt": "CHICHI潮玩IP形象 · 原作品集第3页"
-        },
-        {
-          "page": 4,
-          "src": "/assets/portfolio/details/chichi-ip/page-04.webp",
-          "width": 1200,
-          "height": 3084,
-          "alt": "CHICHI潮玩IP形象 · 原作品集第4页"
-        },
-        {
-          "page": 5,
-          "src": "/assets/portfolio/details/chichi-ip/page-05.webp",
-          "width": 1200,
-          "height": 3897,
-          "alt": "CHICHI潮玩IP形象 · 原作品集第5页"
-        },
-        {
-          "page": 6,
-          "src": "/assets/portfolio/details/chichi-ip/page-06.webp",
-          "width": 1200,
-          "height": 3645,
-          "alt": "CHICHI潮玩IP形象 · 原作品集第6页"
-        }
-      ],
-      "sourceMetrics": [
-        {
-          "label": "IP全矩阵传播声量",
-          "value": "+180%"
-        },
-        {
-          "label": "衍生周边好评率",
-          "value": "99.5%"
-        },
-        {
-          "label": "场景插画拟真质感",
-          "value": "AIGC 3D"
-        }
-      ],
-      "metricsStatus": "copied-from-old-site-not-independently-verified"
+      "metricsStatus": "copied-from-old-site-not-independently-verified",
+      "summary": "围绕用户活跃提升与鲜食心智强化两大核心，参与朴朴超市大促活动的完整设计。"
     }
   ],
   "polaroids": [

@@ -4,24 +4,14 @@
   "entryPath": "/11/editions/winter2026/",
   "canonical": "https://1paopao750.github.io/11/editions/winter2026/",
   "appRoute": "/editions/winter2026",
-  "resourceFiles": 421,
-  "resourceBytes": 188829589,
+  "resourceFiles": 415,
+  "resourceBytes": 186102746,
   "mappedRemoteAssets": 283,
   "files": [
-    {
-      "path": "assets/portfolio/chichi-ip-portfolio.pdf",
-      "bytes": 5446139,
-      "sha256": "51d1817376a02fb3bc19ae489dd1ed8ee4d9a787b9df121c219c1396188496f5"
-    },
     {
       "path": "assets/portfolio/chichi-mascot.webp",
       "bytes": 59440,
       "sha256": "b51f0ebb3615e72aab3c1bfbc8a0ff0842284588264354c5604490e7d5e3916b"
-    },
-    {
-      "path": "assets/portfolio/cover-chichi-ip.webp",
-      "bytes": 153072,
-      "sha256": "8e2e93b83b76cbf73c1fffec4cbf36037b195aaffb4bfa56662ef36d23ee69e1"
     },
     {
       "path": "assets/portfolio/cover-fenwandao-ux.webp",
@@ -29,39 +19,14 @@
       "sha256": "383017aff2c8cf3a9ff83876318633ee171b0f582216c9376b5347ca8396964a"
     },
     {
+      "path": "assets/portfolio/cover-kuaishou-double11.jpg",
+      "bytes": 559502,
+      "sha256": "d3a0ce5f36c269832de12c932c9df3491dd2e15d16fcde5bc9cff9b2d5ebbbf1"
+    },
+    {
       "path": "assets/portfolio/cover-pupu-operations.webp",
       "bytes": 146568,
       "sha256": "42b25274154b6ed8926ec9c7f57761365a49301e1035feb13ae3fd467d5ae869"
-    },
-    {
-      "path": "assets/portfolio/details/chichi-ip/page-01.webp",
-      "bytes": 256136,
-      "sha256": "95ae56d02f2949bd81257dd10dee26d3ac866aed5b157016d088e528622a8833"
-    },
-    {
-      "path": "assets/portfolio/details/chichi-ip/page-02.webp",
-      "bytes": 86230,
-      "sha256": "62329b7c6fbc48551c34610cace8d693b2c8c4ad9d72b0e68652e71fce077e15"
-    },
-    {
-      "path": "assets/portfolio/details/chichi-ip/page-03.webp",
-      "bytes": 258660,
-      "sha256": "eca7241492e750644d1f6038e0e614f13b2d868deb635259e4a20c2777cc170c"
-    },
-    {
-      "path": "assets/portfolio/details/chichi-ip/page-04.webp",
-      "bytes": 194330,
-      "sha256": "87df9583f9ca19b4bd2645a6945f88566bbf91d4e81a59b4a51303936b4f9f63"
-    },
-    {
-      "path": "assets/portfolio/details/chichi-ip/page-05.webp",
-      "bytes": 435146,
-      "sha256": "8ce1c4d346ae7fd3f902b3e56297c74e57775e7614f4faa62a91d15c96830540"
-    },
-    {
-      "path": "assets/portfolio/details/chichi-ip/page-06.webp",
-      "bytes": 290284,
-      "sha256": "909e504cbcdc9e9ee4969acb60cd7dbfec48881333f2d7677d0f6218a78637e5"
     },
     {
       "path": "assets/portfolio/details/fenwandao-ux/page-01.webp",
@@ -279,6 +244,11 @@
       "sha256": "040e8ce8fe1a10415fba61f4fc8fff942dd53c08a2902a69c5befce5f1c67f12"
     },
     {
+      "path": "assets/portfolio/kuaishou-double11-portfolio.pdf",
+      "bytes": 3837265,
+      "sha256": "2cd4d30b93815db33ac35aed423ed999d8d9cdd180b4efef3262d66fd2e19e75"
+    },
+    {
       "path": "assets/portfolio/mascot-confident.webp",
       "bytes": 45782,
       "sha256": "00cd7ad3160c67d616f3066c24b54dbc05b155bfbc4b1910b32a58cb9cbc6194"
@@ -415,8 +385,8 @@
     },
     {
       "path": "native-client/(_locale).editions.winter2026-CdSmWtXg.js",
-      "bytes": 244468,
-      "sha256": "55d0cf6cb047912d72fcb10c153ff1d965553f0b5492b628b7369e744063fa0a"
+      "bytes": 244510,
+      "sha256": "16158aa0cfb85a03ab5c07deef50fb91d6599859994ba647455f5819a3ed1c08"
     },
     {
       "path": "native-client/(_locale).editions.winter2026-Cg7upxC-.js",
@@ -715,8 +685,8 @@
     },
     {
       "path": "portfolio/native.js",
-      "bytes": 52220,
-      "sha256": "d7c8e8ae8b7d3dfd477f5e21a80adb21b8223992345752a4a699168572453001"
+      "bytes": 48565,
+      "sha256": "7b2302bcfa90734693c1f05a7764f63141e9b5974a6bcada6e87ebf2c7315d10"
     },
     {
       "path": "scene-assets/00266f626d2f/ed8e777bc20f4f0d8e5591ec84e5432b.webm",

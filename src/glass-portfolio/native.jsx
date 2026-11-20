@@ -10,8 +10,8 @@ const { profile } = content;
 const chapters = [
   { handle: 'sidekick', title: '关于我', en: 'About me', kind: 'about', copy: '体验设计、视觉表达与 AIGC 创意。' },
   { handle: 'agentic', title: '纷玩岛', en: 'Selected work / 01', project: 0, copy: '从观演需求出发，重新梳理移动端视觉与交互体验。' },
-  { handle: 'online', title: '朴朴超市', en: 'Selected work / 02', project: 1, copy: '以运营视觉与 AIGC，连接活动创意和日常消费。' },
-  { handle: 'retail', title: 'CHICHI', en: 'Selected work / 03', project: 2, copy: '从概念到角色，让想象拥有自己的形态。' },
+  { handle: 'online', title: '快手', en: 'Selected work / 02', project: 1, copy: '从活动会场到宣发模板，串联双 11 的视觉体验。' },
+  { handle: 'retail', title: '朴朴超市', en: 'Selected work / 03', project: 2, copy: '以运营视觉与 AIGC，连接活动创意和日常消费。' },
   { handle: 'marketing', title: '设计之外', en: 'Beyond design', kind: 'beyond', copy: '长跑、旅行，以及像素之外的日常。' },
 ];
 
@@ -92,17 +92,12 @@ function About() {
   </article>;
 }
 
-const summaries = [
-  '聚焦现场文娱与深度观演需求，针对纷玩岛 App 展开的全局视觉交互改版升级。',
-  '围绕用户活跃提升与鲜食心智强化两大核心，参与朴朴超市大促活动的完整设计。',
-  '负责 CHICHI 潮玩 IP 的完整设计流程，包含概念定位、角色造型、表情系统、场景插画与衍生应用。',
-];
 function Project({ index }) {
   const project = content.projects[index];
   return <article className="gp-glass gp-project" id={index === 0 ? 'projects' : project.id}>
     <div className="gp-project-head"><div><p className="gp-kicker">{project.category}</p><h2>{project.title}</h2></div><span className="gp-project-number">0{index+1}</span></div>
     <a className="gp-project-cover" href={project.pdf} target="_blank" rel="noreferrer" aria-label={`查看${project.title}完整作品集`}><img src={project.cover} width={project.coverWidth} height={project.coverHeight} alt={project.title} loading="lazy" /></a>
-    <div className="gp-project-meta"><p>{summaries[index]}</p><div className="gp-tags">{project.tools.slice(0,4).map(t => <span key={t}>{t}</span>)}</div></div>
+    <div className="gp-project-meta"><p>{project.summary}</p><div className="gp-tags">{project.tools.slice(0,4).map(t => <span key={t}>{t}</span>)}</div></div>
     <div className="gp-project-copy"><div className="gp-copy-block"><p className="gp-kicker">MY ROLE / 我的职责</p><p>{project.role}</p></div><div className="gp-copy-block"><p className="gp-kicker">DESIGN / 设计方向</p><p>{project.subtitle}</p></div></div>
     <div className="gp-project-actions"><a href={project.pdf} target="_blank" rel="noreferrer">查看完整项目 <span>PDF · {project.pdfPageCount} PAGES</span></a></div>
   </article>;

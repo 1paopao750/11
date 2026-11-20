@@ -430,7 +430,32 @@ var content_default = {
           value: "+26.3%"
         }
       ],
-      metricsStatus: "copied-from-old-site-not-independently-verified"
+      metricsStatus: "copied-from-old-site-not-independently-verified",
+      summary: "\u805A\u7126\u73B0\u573A\u6587\u5A31\u4E0E\u6DF1\u5EA6\u89C2\u6F14\u9700\u6C42\uFF0C\u9488\u5BF9\u7EB7\u73A9\u5C9B App \u5C55\u5F00\u7684\u5168\u5C40\u89C6\u89C9\u4EA4\u4E92\u6539\u7248\u5347\u7EA7\u3002"
+    },
+    {
+      id: "kuaishou-double11",
+      title: "\u5FEB\u624B\u7535\u5546\u53CC11\u8FD0\u8425\u89C6\u89C9\u8BBE\u8BA1",
+      subtitle: "Kuaishou E-commerce Double 11 Campaign",
+      category: "\u7535\u5546\u8FD0\u8425 / \u6D3B\u52A8\u4F1A\u573A / \u89C6\u89C9\u6A21\u677F",
+      tags: [
+        "\u6D3B\u52A8\u4F1A\u573A",
+        "\u5BA3\u53D1\u6A21\u677F",
+        "B \u7AEF\u6848\u4F8B",
+        "AI \u5DE5\u4F5C\u6D41"
+      ],
+      role: "\u8FD0\u8425\u89C6\u89C9\u8BBE\u8BA1",
+      summary: "\u56F4\u7ED5\u5FEB\u624B\u7535\u5546\u53CC 11\uFF0C\u53C2\u4E0E\u6D3B\u52A8\u4F1A\u573A\u3001\u5BA3\u53D1\u6A21\u677F\u53CA\u5546\u5BB6\u4E0E\u8FBE\u4EBA\u6848\u4F8B\u7684\u89C6\u89C9\u8BBE\u8BA1\uFF0C\u5E76\u63A2\u7D22\u53EF\u590D\u7528\u7684 AI \u8BBE\u8BA1\u5DE5\u4F5C\u6D41\u3002",
+      description: "\u56F4\u7ED5\u5FEB\u624B\u7535\u5546\u53CC 11\uFF0C\u8BBE\u8BA1\u8001\u94C1\u6652\u5355\u6D3B\u52A8\u4E3B\u4F1A\u573A\u53CA\u62BD\u5956\u4EFB\u52A1\u6A21\u5757\uFF0C\u5EF6\u5C55\u5916\u5BA3\u6D77\u62A5\u3001\u76F4\u64AD\u65E5\u5386\u3001\u8D27\u76D8\u699C\u5355\u3001\u5927\u4FC3\u6A21\u677F\u548C\u5546\u5BB6\u4E0E\u8FBE\u4EBA\u6848\u4F8B\uFF0C\u5E76\u68B3\u7406\u8BBE\u8BA1\u6587\u4EF6\u8F6C\u6362\u4E0E AI \u4EBA\u50CF\u7CBE\u4FEE\u6D41\u7A0B\u3002",
+      tools: [
+        "Figma"
+      ],
+      cover: "/11/assets/portfolio/cover-kuaishou-double11.jpg",
+      coverWidth: 1571,
+      coverHeight: 1600,
+      pdf: "/11/assets/portfolio/kuaishou-double11-portfolio.pdf",
+      pdfPageCount: 4,
+      pages: []
     },
     {
       title: "\u6734\u6734\u8D85\u5E02app\u8FD0\u8425\u6D3B\u52A8",
@@ -552,105 +577,8 @@ var content_default = {
           value: "+32.4%"
         }
       ],
-      metricsStatus: "copied-from-old-site-not-independently-verified"
-    },
-    {
-      title: "CHICHI\u6F6E\u73A9IP\u5F62\u8C61",
-      subtitle: "CHICHI Super World Toy Concept & Extended Brand Assets",
-      category: "IP\u89D2\u8272\u9020\u578B / \u4E09\u7EF4\u89C6\u89C9 / \u5546\u4E1A\u5468\u8FB9\u5EF6\u5C55",
-      tags: [
-        "IP\u89D2\u8272\u8BBE\u8BA1",
-        "\u8D85\u7EA7\u4E16\u754C\u7CFB\u5217",
-        "\u8868\u60C5\u7CFB\u7EDF",
-        "\u573A\u666F\u63D2\u753B",
-        "\u5468\u8FB9\u5EF6\u4F38"
-      ],
-      year: "2026",
-      role: "\u4E3B\u521B IP \u89C6\u89C9\u8BBE\u8BA1\u5E08",
-      description: "\u8D1F\u8D23 CHICHI \u6F6E\u73A9 IP \u7684\u5B8C\u6574\u8BBE\u8BA1\u6D41\u7A0B\uFF0C\u5305\u542B\u4ECE\u524D\u671F\u6982\u5FF5\u5B9A\u4F4D\u3001\u89D2\u8272\u9020\u578B\u8BBE\u8BA1\uFF08\u6B63\u89C6\u56FE\u3001\u4FA7\u89C6\u56FE\u3001\u540E\u89C6\u56FE\uFF09\uFF0C\u5230\u8868\u60C5\u7CFB\u7EDF\u3001\u8D85\u7EA7\u4E16\u754C\u7CFB\u5217\u5C55\u793A\uFF08\u65E5\u672C\u5C11\u5973\u3001\u5370\u5EA6\u54C8\u7F57\u3001\u7F8E\u56FD\u751C\u5FC3\uFF09\u4EE5\u53CA\u573A\u666F\u63D2\u753B\uFF08\u7A3B\u7530\u65F6\u5149\u3001\u6E29\u60C5\u6C99\u5806\u3001\u6293\u5A03\u5A03\u673A\uFF09\u4E0E\u884D\u751F\u5E94\u7528\u843D\u5730\uFF0C\u6253\u9020\u5177\u5907\u5F3A\u5927\u54C1\u724C\u8BC6\u522B\u5EA6\u4E0E\u7528\u6237\u60C5\u611F\u5F52\u5C5E\u611F\u7684\u9AD8\u8D28\u611F\u6F6E\u73A9\u5F62\u8C61\u3002",
-      challenge: "\u5982\u4F55\u901A\u8FC7\u6781\u5177\u8FA8\u8BC6\u5EA6\u7684\u89C6\u89C9\u7B26\u53F7\u4E0E\u4E30\u5BCC\u591A\u5F69\u7684\u4E16\u754C\u89C2\uFF0C\u6253\u9020\u80FD\u591F\u8DE8\u8D8A\u4E0D\u540C\u6587\u5316\u4E0E\u573A\u666F\u3001\u5E26\u6765\u6E29\u60C5\u966A\u4F34\u611F\u4E0E\u9AD8\u5546\u4E1A\u8F6C\u5316\u7387\u7684\u6F6E\u73A9IP\uFF1F",
-      solution: "\u63D0\u53D6\u4E13\u5C5E\u54C1\u724C\u89C6\u89C9\u8BED\u8A00\uFF0C\u8FD0\u7528\u67D4\u548C\u5706\u6DA6\u7684\u9020\u578B\u66F2\u7387\u4E0E\u7EC6\u817B\u8D28\u611F\uFF0C\u914D\u5408\u4E3B\u9898\u573A\u666F\u6C1B\u56F4\u63D2\u753B\u4E0E\u5B9E\u4F53\u884D\u751F\u54C1\u5F00\u53D1\uFF0C\u6781\u5927\u62D3\u5C55\u4E86 IP \u5728\u5185\u5BB9\u4F20\u64AD\u3001\u54C1\u724C\u5468\u8FB9\u4E0E\u60C5\u611F\u966A\u4F34\u573A\u666F\u4E2D\u7684\u5546\u4E1A\u4EF7\u503C\u3002",
-      tools: [
-        "Illustrator",
-        "Photoshop",
-        "Blender",
-        "AIGC 3D"
-      ],
-      link: "https://figma.com/@cagwp66",
-      id: "chichi-ip",
-      sourceId: "zephyr-journal",
-      cover: "/11/assets/portfolio/cover-chichi-ip.webp",
-      coverWidth: 1200,
-      coverHeight: 917,
-      pdf: "/11/assets/portfolio/chichi-ip-portfolio.pdf",
-      pdfPageCount: 6,
-      detailImages: [
-        "/11/assets/portfolio/details/chichi-ip/page-01.webp",
-        "/11/assets/portfolio/details/chichi-ip/page-02.webp",
-        "/11/assets/portfolio/details/chichi-ip/page-03.webp",
-        "/11/assets/portfolio/details/chichi-ip/page-04.webp",
-        "/11/assets/portfolio/details/chichi-ip/page-05.webp",
-        "/11/assets/portfolio/details/chichi-ip/page-06.webp"
-      ],
-      pages: [
-        {
-          page: 1,
-          src: "/11/assets/portfolio/details/chichi-ip/page-01.webp",
-          width: 1200,
-          height: 4127,
-          alt: "CHICHI\u6F6E\u73A9IP\u5F62\u8C61 \xB7 \u539F\u4F5C\u54C1\u96C6\u7B2C1\u9875"
-        },
-        {
-          page: 2,
-          src: "/11/assets/portfolio/details/chichi-ip/page-02.webp",
-          width: 1200,
-          height: 1879,
-          alt: "CHICHI\u6F6E\u73A9IP\u5F62\u8C61 \xB7 \u539F\u4F5C\u54C1\u96C6\u7B2C2\u9875"
-        },
-        {
-          page: 3,
-          src: "/11/assets/portfolio/details/chichi-ip/page-03.webp",
-          width: 1200,
-          height: 3773,
-          alt: "CHICHI\u6F6E\u73A9IP\u5F62\u8C61 \xB7 \u539F\u4F5C\u54C1\u96C6\u7B2C3\u9875"
-        },
-        {
-          page: 4,
-          src: "/11/assets/portfolio/details/chichi-ip/page-04.webp",
-          width: 1200,
-          height: 3084,
-          alt: "CHICHI\u6F6E\u73A9IP\u5F62\u8C61 \xB7 \u539F\u4F5C\u54C1\u96C6\u7B2C4\u9875"
-        },
-        {
-          page: 5,
-          src: "/11/assets/portfolio/details/chichi-ip/page-05.webp",
-          width: 1200,
-          height: 3897,
-          alt: "CHICHI\u6F6E\u73A9IP\u5F62\u8C61 \xB7 \u539F\u4F5C\u54C1\u96C6\u7B2C5\u9875"
-        },
-        {
-          page: 6,
-          src: "/11/assets/portfolio/details/chichi-ip/page-06.webp",
-          width: 1200,
-          height: 3645,
-          alt: "CHICHI\u6F6E\u73A9IP\u5F62\u8C61 \xB7 \u539F\u4F5C\u54C1\u96C6\u7B2C6\u9875"
-        }
-      ],
-      sourceMetrics: [
-        {
-          label: "IP\u5168\u77E9\u9635\u4F20\u64AD\u58F0\u91CF",
-          value: "+180%"
-        },
-        {
-          label: "\u884D\u751F\u5468\u8FB9\u597D\u8BC4\u7387",
-          value: "99.5%"
-        },
-        {
-          label: "\u573A\u666F\u63D2\u753B\u62DF\u771F\u8D28\u611F",
-          value: "AIGC 3D"
-        }
-      ],
-      metricsStatus: "copied-from-old-site-not-independently-verified"
+      metricsStatus: "copied-from-old-site-not-independently-verified",
+      summary: "\u56F4\u7ED5\u7528\u6237\u6D3B\u8DC3\u63D0\u5347\u4E0E\u9C9C\u98DF\u5FC3\u667A\u5F3A\u5316\u4E24\u5927\u6838\u5FC3\uFF0C\u53C2\u4E0E\u6734\u6734\u8D85\u5E02\u5927\u4FC3\u6D3B\u52A8\u7684\u5B8C\u6574\u8BBE\u8BA1\u3002"
     }
   ],
   polaroids: [
@@ -819,8 +747,8 @@ var { profile } = content_default;
 var chapters = [
   { handle: "sidekick", title: "\u5173\u4E8E\u6211", en: "About me", kind: "about", copy: "\u4F53\u9A8C\u8BBE\u8BA1\u3001\u89C6\u89C9\u8868\u8FBE\u4E0E AIGC \u521B\u610F\u3002" },
   { handle: "agentic", title: "\u7EB7\u73A9\u5C9B", en: "Selected work / 01", project: 0, copy: "\u4ECE\u89C2\u6F14\u9700\u6C42\u51FA\u53D1\uFF0C\u91CD\u65B0\u68B3\u7406\u79FB\u52A8\u7AEF\u89C6\u89C9\u4E0E\u4EA4\u4E92\u4F53\u9A8C\u3002" },
-  { handle: "online", title: "\u6734\u6734\u8D85\u5E02", en: "Selected work / 02", project: 1, copy: "\u4EE5\u8FD0\u8425\u89C6\u89C9\u4E0E AIGC\uFF0C\u8FDE\u63A5\u6D3B\u52A8\u521B\u610F\u548C\u65E5\u5E38\u6D88\u8D39\u3002" },
-  { handle: "retail", title: "CHICHI", en: "Selected work / 03", project: 2, copy: "\u4ECE\u6982\u5FF5\u5230\u89D2\u8272\uFF0C\u8BA9\u60F3\u8C61\u62E5\u6709\u81EA\u5DF1\u7684\u5F62\u6001\u3002" },
+  { handle: "online", title: "\u5FEB\u624B", en: "Selected work / 02", project: 1, copy: "\u4ECE\u6D3B\u52A8\u4F1A\u573A\u5230\u5BA3\u53D1\u6A21\u677F\uFF0C\u4E32\u8054\u53CC 11 \u7684\u89C6\u89C9\u4F53\u9A8C\u3002" },
+  { handle: "retail", title: "\u6734\u6734\u8D85\u5E02", en: "Selected work / 03", project: 2, copy: "\u4EE5\u8FD0\u8425\u89C6\u89C9\u4E0E AIGC\uFF0C\u8FDE\u63A5\u6D3B\u52A8\u521B\u610F\u548C\u65E5\u5E38\u6D88\u8D39\u3002" },
   { handle: "marketing", title: "\u8BBE\u8BA1\u4E4B\u5916", en: "Beyond design", kind: "beyond", copy: "\u957F\u8DD1\u3001\u65C5\u884C\uFF0C\u4EE5\u53CA\u50CF\u7D20\u4E4B\u5916\u7684\u65E5\u5E38\u3002" }
 ];
 function adaptCollections(original = []) {
@@ -873,14 +801,9 @@ function PortfolioHero({ getLenis }) {
 function About() {
   return /* @__PURE__ */ h.createElement("article", { className: "gp-glass gp-about-grid", id: "experience" }, /* @__PURE__ */ h.createElement("div", { className: "gp-profile" }, /* @__PURE__ */ h.createElement("p", { className: "gp-kicker" }, "INTRODUCTION / \u4E2A\u4EBA\u4ECB\u7ECD"), /* @__PURE__ */ h.createElement("h2", null, "\u4F60\u597D\uFF0C\u6211\u662F", profile.name, "\u3002"), /* @__PURE__ */ h.createElement("p", { className: "gp-lead" }, profile.intro), /* @__PURE__ */ h.createElement("p", null, profile.bio), /* @__PURE__ */ h.createElement("div", { className: "gp-tags" }, profile.disciplines.map((x) => /* @__PURE__ */ h.createElement("span", { key: x }, x))), /* @__PURE__ */ h.createElement("p", { className: "gp-tools" }, profile.tools.join(" / "))), /* @__PURE__ */ h.createElement("div", { className: "gp-resume" }, /* @__PURE__ */ h.createElement("p", { className: "gp-kicker" }, "EXPERIENCE / \u5C65\u5386"), content_default.experience.map((entry) => /* @__PURE__ */ h.createElement("div", { key: entry.id, className: "gp-resume-row" }, /* @__PURE__ */ h.createElement("time", null, entry.period), /* @__PURE__ */ h.createElement("h3", null, entry.company), /* @__PURE__ */ h.createElement("p", { className: "gp-resume-role" }, entry.role), /* @__PURE__ */ h.createElement("p", null, entry.description)))));
 }
-var summaries = [
-  "\u805A\u7126\u73B0\u573A\u6587\u5A31\u4E0E\u6DF1\u5EA6\u89C2\u6F14\u9700\u6C42\uFF0C\u9488\u5BF9\u7EB7\u73A9\u5C9B App \u5C55\u5F00\u7684\u5168\u5C40\u89C6\u89C9\u4EA4\u4E92\u6539\u7248\u5347\u7EA7\u3002",
-  "\u56F4\u7ED5\u7528\u6237\u6D3B\u8DC3\u63D0\u5347\u4E0E\u9C9C\u98DF\u5FC3\u667A\u5F3A\u5316\u4E24\u5927\u6838\u5FC3\uFF0C\u53C2\u4E0E\u6734\u6734\u8D85\u5E02\u5927\u4FC3\u6D3B\u52A8\u7684\u5B8C\u6574\u8BBE\u8BA1\u3002",
-  "\u8D1F\u8D23 CHICHI \u6F6E\u73A9 IP \u7684\u5B8C\u6574\u8BBE\u8BA1\u6D41\u7A0B\uFF0C\u5305\u542B\u6982\u5FF5\u5B9A\u4F4D\u3001\u89D2\u8272\u9020\u578B\u3001\u8868\u60C5\u7CFB\u7EDF\u3001\u573A\u666F\u63D2\u753B\u4E0E\u884D\u751F\u5E94\u7528\u3002"
-];
 function Project({ index }) {
   const project = content_default.projects[index];
-  return /* @__PURE__ */ h.createElement("article", { className: "gp-glass gp-project", id: index === 0 ? "projects" : project.id }, /* @__PURE__ */ h.createElement("div", { className: "gp-project-head" }, /* @__PURE__ */ h.createElement("div", null, /* @__PURE__ */ h.createElement("p", { className: "gp-kicker" }, project.category), /* @__PURE__ */ h.createElement("h2", null, project.title)), /* @__PURE__ */ h.createElement("span", { className: "gp-project-number" }, "0", index + 1)), /* @__PURE__ */ h.createElement("a", { className: "gp-project-cover", href: project.pdf, target: "_blank", rel: "noreferrer", "aria-label": `\u67E5\u770B${project.title}\u5B8C\u6574\u4F5C\u54C1\u96C6` }, /* @__PURE__ */ h.createElement("img", { src: project.cover, width: project.coverWidth, height: project.coverHeight, alt: project.title, loading: "lazy" })), /* @__PURE__ */ h.createElement("div", { className: "gp-project-meta" }, /* @__PURE__ */ h.createElement("p", null, summaries[index]), /* @__PURE__ */ h.createElement("div", { className: "gp-tags" }, project.tools.slice(0, 4).map((t) => /* @__PURE__ */ h.createElement("span", { key: t }, t)))), /* @__PURE__ */ h.createElement("div", { className: "gp-project-copy" }, /* @__PURE__ */ h.createElement("div", { className: "gp-copy-block" }, /* @__PURE__ */ h.createElement("p", { className: "gp-kicker" }, "MY ROLE / \u6211\u7684\u804C\u8D23"), /* @__PURE__ */ h.createElement("p", null, project.role)), /* @__PURE__ */ h.createElement("div", { className: "gp-copy-block" }, /* @__PURE__ */ h.createElement("p", { className: "gp-kicker" }, "DESIGN / \u8BBE\u8BA1\u65B9\u5411"), /* @__PURE__ */ h.createElement("p", null, project.subtitle))), /* @__PURE__ */ h.createElement("div", { className: "gp-project-actions" }, /* @__PURE__ */ h.createElement("a", { href: project.pdf, target: "_blank", rel: "noreferrer" }, "\u67E5\u770B\u5B8C\u6574\u9879\u76EE ", /* @__PURE__ */ h.createElement("span", null, "PDF \xB7 ", project.pdfPageCount, " PAGES"))));
+  return /* @__PURE__ */ h.createElement("article", { className: "gp-glass gp-project", id: index === 0 ? "projects" : project.id }, /* @__PURE__ */ h.createElement("div", { className: "gp-project-head" }, /* @__PURE__ */ h.createElement("div", null, /* @__PURE__ */ h.createElement("p", { className: "gp-kicker" }, project.category), /* @__PURE__ */ h.createElement("h2", null, project.title)), /* @__PURE__ */ h.createElement("span", { className: "gp-project-number" }, "0", index + 1)), /* @__PURE__ */ h.createElement("a", { className: "gp-project-cover", href: project.pdf, target: "_blank", rel: "noreferrer", "aria-label": `\u67E5\u770B${project.title}\u5B8C\u6574\u4F5C\u54C1\u96C6` }, /* @__PURE__ */ h.createElement("img", { src: project.cover, width: project.coverWidth, height: project.coverHeight, alt: project.title, loading: "lazy" })), /* @__PURE__ */ h.createElement("div", { className: "gp-project-meta" }, /* @__PURE__ */ h.createElement("p", null, project.summary), /* @__PURE__ */ h.createElement("div", { className: "gp-tags" }, project.tools.slice(0, 4).map((t) => /* @__PURE__ */ h.createElement("span", { key: t }, t)))), /* @__PURE__ */ h.createElement("div", { className: "gp-project-copy" }, /* @__PURE__ */ h.createElement("div", { className: "gp-copy-block" }, /* @__PURE__ */ h.createElement("p", { className: "gp-kicker" }, "MY ROLE / \u6211\u7684\u804C\u8D23"), /* @__PURE__ */ h.createElement("p", null, project.role)), /* @__PURE__ */ h.createElement("div", { className: "gp-copy-block" }, /* @__PURE__ */ h.createElement("p", { className: "gp-kicker" }, "DESIGN / \u8BBE\u8BA1\u65B9\u5411"), /* @__PURE__ */ h.createElement("p", null, project.subtitle))), /* @__PURE__ */ h.createElement("div", { className: "gp-project-actions" }, /* @__PURE__ */ h.createElement("a", { href: project.pdf, target: "_blank", rel: "noreferrer" }, "\u67E5\u770B\u5B8C\u6574\u9879\u76EE ", /* @__PURE__ */ h.createElement("span", null, "PDF \xB7 ", project.pdfPageCount, " PAGES"))));
 }
 function Beyond({ getLenis }) {
   return /* @__PURE__ */ h.createElement("div", { className: "gp-beyond" }, /* @__PURE__ */ h.createElement("article", { className: "gp-glass", id: "beyond" }, /* @__PURE__ */ h.createElement("p", { className: "gp-kicker" }, "BEYOND PIXELS / \u8BBE\u8BA1\u4E4B\u5916"), /* @__PURE__ */ h.createElement("h2", null, "\u8DD1\u5F97\u66F4\u8FDC\uFF0C\u770B\u5F97\u66F4\u591A\u3002"), /* @__PURE__ */ h.createElement("p", { className: "gp-lead" }, "\u957F\u8DD1\u3001\u65C5\u884C\uFF0C\u8BA9\u521B\u4F5C\u59CB\u7EC8\u4FDD\u6301\u597D\u5947\u3002"), /* @__PURE__ */ h.createElement("div", { className: "gp-gallery" }, [content_default.gallery[0], content_default.gallery[3], content_default.gallery[7]].filter(Boolean).map((g) => /* @__PURE__ */ h.createElement("figure", { key: g.src }, /* @__PURE__ */ h.createElement("img", { src: g.src, alt: g.alt || "\u6211\u7684\u65E5\u5E38\u5F71\u50CF", loading: "lazy" }))))), /* @__PURE__ */ h.createElement("article", { className: "gp-glass gp-contact-panel", id: "contact" }, /* @__PURE__ */ h.createElement("div", null, /* @__PURE__ */ h.createElement("p", { className: "gp-kicker" }, "CONTACT / \u8054\u7CFB\u6211"), /* @__PURE__ */ h.createElement("h2", null, "\u671F\u5F85\u4E0E\u4F60\u5408\u4F5C\u3002"), /* @__PURE__ */ h.createElement("p", null, "\u9879\u76EE\u5408\u4F5C\uFF0C\u6216\u5173\u4E8E\u8BBE\u8BA1\u7684\u4EA4\u6D41\u3002")), /* @__PURE__ */ h.createElement("div", { className: "gp-contact-methods" }, /* @__PURE__ */ h.createElement("a", { href: content_default.contact.emailHref }, /* @__PURE__ */ h.createElement("span", null, "EMAIL"), /* @__PURE__ */ h.createElement("strong", null, content_default.contact.email)), /* @__PURE__ */ h.createElement("div", null, /* @__PURE__ */ h.createElement("span", null, "WECHAT"), /* @__PURE__ */ h.createElement("strong", null, content_default.contact.wechat)), /* @__PURE__ */ h.createElement("a", { href: content_default.contact.figma, target: "_blank", rel: "noreferrer" }, /* @__PURE__ */ h.createElement("span", null, "FIGMA"), /* @__PURE__ */ h.createElement("strong", null, "@cagwp66")))), /* @__PURE__ */ h.createElement("footer", { className: "gp-footer" }, /* @__PURE__ */ h.createElement("span", null, "\xA9 \u90ED\u6587\u9E4F \xB7 \u4F5C\u54C1\u96C6"), /* @__PURE__ */ h.createElement("a", { href: "#intro", onClick: (e) => scrollLink("intro", getLenis, e) }, "\u56DE\u5230\u9876\u90E8")));
