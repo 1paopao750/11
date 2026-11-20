@@ -164,6 +164,12 @@ body[data-portfolio-native] {
 [data-portfolio-native] .gp-project-head > p:not(.gp-kicker):not(.gp-project-subtitle) { max-width: 48em; margin-top: 20px; color: var(--gp-muted); font-size: 14px; line-height: 1.95; }
 [data-portfolio-native] .gp-project-cover { display: block; overflow: hidden; margin: 0; border: 1px solid rgba(255, 255, 255, .17); border-radius: 17px; background: rgba(255, 255, 255, .025); }
 [data-portfolio-native] .gp-project-cover img { width: 100%; height: auto; max-height: none; object-fit: contain; object-position: center; }
+/* Hide the supplied poster's narrow top and right print margins. */
+[data-portfolio-native] [data-portfolio-chapter="kuaishou-double11"] .gp-project-cover img {
+  width: 101%;
+  max-width: none;
+  margin-top: -.2%;
+}
 [data-portfolio-native] .gp-project-meta { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 18px 28px; margin-top: 24px; color: var(--gp-muted); font-size: 12px; line-height: 1.8; }
 [data-portfolio-native] .gp-project-meta > div { min-width: 0; }
 [data-portfolio-native] .gp-project-meta > p { max-width: 46em; font-size: 14px; line-height: 1.95; }

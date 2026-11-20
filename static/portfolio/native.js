@@ -786,7 +786,7 @@ function PortfolioHeader({ getLenis }) {
     if (!document.querySelector("link[data-native-portfolio]")) {
       const link = document.createElement("link");
       link.rel = "stylesheet";
-      link.href = "/11/portfolio/native.css";
+      link.href = "/11/portfolio/native.css?v=20261120-cover";
       link.dataset.nativePortfolio = "";
       document.head.append(link);
     }

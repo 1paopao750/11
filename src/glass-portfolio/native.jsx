@@ -47,7 +47,7 @@ export function PortfolioHeader({ getLenis }) {
     document.title = '郭文鹏 · 体验设计作品集';
     if (!document.querySelector('link[data-native-portfolio]')) {
       const link = document.createElement('link');
-      link.rel = 'stylesheet'; link.href = '/portfolio/native.css'; link.dataset.nativePortfolio = '';
+      link.rel = 'stylesheet'; link.href = '/portfolio/native.css?v=20261120-cover'; link.dataset.nativePortfolio = '';
       document.head.append(link);
     }
     return () => document.documentElement.removeAttribute('data-portfolio-native');
