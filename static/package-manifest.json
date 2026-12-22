@@ -4,29 +4,29 @@
   "entryPath": "/11/editions/winter2026/",
   "canonical": "https://1paopao750.github.io/11/editions/winter2026/",
   "appRoute": "/editions/winter2026",
-  "resourceFiles": 415,
-  "resourceBytes": 186102981,
+  "resourceFiles": 433,
+  "resourceBytes": 189429052,
   "mappedRemoteAssets": 283,
   "files": [
-    {
-      "path": "assets/portfolio/chichi-mascot.webp",
-      "bytes": 59440,
-      "sha256": "b51f0ebb3615e72aab3c1bfbc8a0ff0842284588264354c5604490e7d5e3916b"
-    },
     {
       "path": "assets/portfolio/cover-fenwandao-ux.webp",
       "bytes": 108188,
       "sha256": "383017aff2c8cf3a9ff83876318633ee171b0f582216c9376b5347ca8396964a"
     },
     {
-      "path": "assets/portfolio/cover-kuaishou-double11.jpg",
-      "bytes": 559502,
-      "sha256": "d3a0ce5f36c269832de12c932c9df3491dd2e15d16fcde5bc9cff9b2d5ebbbf1"
+      "path": "assets/portfolio/cover-kuaishou-campaigns.jpg",
+      "bytes": 589635,
+      "sha256": "6315ed3fad0b158cd3a54c5986f38912afb868fcf094fde81a9b2d654304c0cd"
     },
     {
       "path": "assets/portfolio/cover-pupu-operations.webp",
       "bytes": 146568,
       "sha256": "42b25274154b6ed8926ec9c7f57761365a49301e1035feb13ae3fd467d5ae869"
+    },
+    {
+      "path": "assets/portfolio/designer-portrait.webp",
+      "bytes": 253896,
+      "sha256": "d8d895b567f2cc13991c16d1cf2a1ba5e5faf6e1b5fb522e5e3cf08db3290a7d"
     },
     {
       "path": "assets/portfolio/details/fenwandao-ux/page-01.webp",
@@ -204,6 +204,11 @@
       "sha256": "8f3a476160bab10ba84714ad5b5cea0c7a5f0a8a21beaf3678393a0a867e9bc0"
     },
     {
+      "path": "assets/portfolio/fw-home.webp",
+      "bytes": 163530,
+      "sha256": "699886a347c5efb42442d8388c741cf0bc8823132ce82e49b7084d8902704ca6"
+    },
+    {
       "path": "assets/portfolio/gallery-01.webp",
       "bytes": 172570,
       "sha256": "50fd1673e8187f9aef142813dbaa4968e2f094969e71a6434f1af468aca6b729"
@@ -244,9 +249,14 @@
       "sha256": "040e8ce8fe1a10415fba61f4fc8fff942dd53c08a2902a69c5befce5f1c67f12"
     },
     {
-      "path": "assets/portfolio/kuaishou-double11-portfolio.pdf",
-      "bytes": 3837265,
-      "sha256": "2cd4d30b93815db33ac35aed423ed999d8d9cdd180b4efef3262d66fd2e19e75"
+      "path": "assets/portfolio/ks-winter.jpg",
+      "bytes": 233087,
+      "sha256": "f873a73ce6bcfd9a27d6fec40dae2647c5fb3202b53a5cbae4efb3d08b9e6d11"
+    },
+    {
+      "path": "assets/portfolio/kuaishou-campaigns-portfolio.pdf",
+      "bytes": 6137433,
+      "sha256": "8ddd2514109875ab4c104f484c0eef18a46aac2c26a5e2891224e5f00edce045"
     },
     {
       "path": "assets/portfolio/mascot-confident.webp",
@@ -294,9 +304,19 @@
       "sha256": "f524c893353abd638b35c3b2fd04158c5a49fdfcc1489553bfbb330b625c3c75"
     },
     {
+      "path": "assets/portfolio/pp-fresh.jpg",
+      "bytes": 200399,
+      "sha256": "0f3c17df24a1d15dfce1ad12e5afeded7627c8f4eb71224ff7c74713abffd3bd"
+    },
+    {
       "path": "assets/portfolio/pupu-operations-portfolio.pdf",
       "bytes": 14998365,
       "sha256": "959c55ec61dd555f6dcae5d8510a66a1532ad4266c0686c221ca81ad060165d2"
+    },
+    {
+      "path": "assets/portfolio/ride-day.webp",
+      "bytes": 117432,
+      "sha256": "85afc6e5f7d82669cf6491d76c48d695cc63a18c723b2850e0fa03294d9f9106"
     },
     {
       "path": "media/EW26_Hero_251207v3_compressed-optimized.glb",
@@ -385,8 +405,8 @@
     },
     {
       "path": "native-client/(_locale).editions.winter2026-CdSmWtXg.js",
-      "bytes": 244510,
-      "sha256": "16158aa0cfb85a03ab5c07deef50fb91d6599859994ba647455f5819a3ed1c08"
+      "bytes": 244516,
+      "sha256": "8b885741ab24fb9c06d980e69be01ad08ef6b0515516143949a07b24f139f8bc"
     },
     {
       "path": "native-client/(_locale).editions.winter2026-Cg7upxC-.js",
@@ -400,8 +420,8 @@
     },
     {
       "path": "native-client/AgenticScene-6ANDe0E9.js",
-      "bytes": 1208,
-      "sha256": "8bbc47bde384060697ad7425d265ffb1a72f2aa57d1beb0d5f2f473a81e1210d"
+      "bytes": 176,
+      "sha256": "5f8fcfe0cef7502c70a10f54c5da65b02ae2ba9e602b9112f591f121e7cb5c25"
     },
     {
       "path": "native-client/B2BScene-CLnkLJDW.js",
@@ -410,8 +430,8 @@
     },
     {
       "path": "native-client/Background-DpyJh-o1.js",
-      "bytes": 1045736,
-      "sha256": "a8b02bf745e8115786ed0a9a16c365bff84147ae3736b5232ff1514dd37f491b"
+      "bytes": 1046000,
+      "sha256": "ef192def1085304ae061447a5a7f91eb0d3a5773bd6851162e95b391a83be5ac"
     },
     {
       "path": "native-client/Butterflies-pNugjQAd.js",
@@ -465,18 +485,18 @@
     },
     {
       "path": "native-client/HeroScene-CQfa8zjw.js",
-      "bytes": 1174,
-      "sha256": "6b1c4baa6a23c6228bc3543a44b79ca9327a317fc3544526c0b034b81ffb47cb"
+      "bytes": 38,
+      "sha256": "eeba771860de346a838cd0b4ae101730018ecf485ca53e1c7260a0e8776104ca"
     },
     {
       "path": "native-client/MarketingScene-D6KzSPZU.js",
-      "bytes": 1214,
-      "sha256": "220c8c191f6c45a0bd8c5863d26a5236fa505ae6546f0202707b951920fcdceb"
+      "bytes": 180,
+      "sha256": "1bcfcb087f209c90c06cdcd614762e3374153a9616d3ef8a14107f64011739a7"
     },
     {
       "path": "native-client/OnlineScene-DEwqOdwU.js",
-      "bytes": 1205,
-      "sha256": "aa888bb52403728a6a24877097949ad7f29f881e00ea286fec3322e7ca82481d"
+      "bytes": 176,
+      "sha256": "33cc0a3dc303906fabaf89ac573b6432cd43c287c51cdc3a15611d6366f0c8de"
     },
     {
       "path": "native-client/OperationsScene-C6j68HCe.js",
@@ -490,8 +510,8 @@
     },
     {
       "path": "native-client/RetailScene-B0aB0Kby.js",
-      "bytes": 1205,
-      "sha256": "e6d9368d431fc6f123e7dfc15a4823187ada1f6f1212c6b695264b307a2ad0a4"
+      "bytes": 168,
+      "sha256": "690b3970822cce99a5b03df4c141e6482abe2dc14dbbd7a3f977cece05ad2485"
     },
     {
       "path": "native-client/RiveInner-BpXwvTLn.js",
@@ -510,8 +530,38 @@
     },
     {
       "path": "native-client/SidekickScene-BGrFo1zW.js",
-      "bytes": 1223,
-      "sha256": "2bc998df87f17153fe9dd39bddb2124afa6a4c45e2ceb40650fad57fa33f7cc7"
+      "bytes": 178,
+      "sha256": "19b93461d5a8a8e8b95e10a2fcdab5fdf2f62b66ed73bc2b70698366ab2e0bff"
+    },
+    {
+      "path": "native-client/about.js",
+      "bytes": 8778,
+      "sha256": "605c2f5275e4c430c3bca5a324de93c231eda764d21ed0632b64ce7f90e1b820"
+    },
+    {
+      "path": "native-client/badge.js",
+      "bytes": 8750,
+      "sha256": "bd9c8a7bda160df092299861ec273c110e49c03cdb4e9f0276409c1d6f1762ce"
+    },
+    {
+      "path": "native-client/badge.theatre.json",
+      "bytes": 1035,
+      "sha256": "3f74f07b260497e423ab5832add277cbab017e572ca62e0e5f2aa81093cae0f2"
+    },
+    {
+      "path": "native-client/badgeFace.js",
+      "bytes": 8302,
+      "sha256": "f521a555dc8bef0180b9843f6531f63285ad322bbfd2fe1209804d3dd6101158"
+    },
+    {
+      "path": "native-client/badgeStrap.js",
+      "bytes": 9050,
+      "sha256": "b2ea6aaa090a0359861e84e9a1c67ac29a3f52ed08e9c3ca981d8da61d6d252d"
+    },
+    {
+      "path": "native-client/beyond.js",
+      "bytes": 8311,
+      "sha256": "fd4aef953f3120165f5532c4c66cd8ba785d37c19d178ceb8ed27355066b3352"
     },
     {
       "path": "native-client/components-BdJai906.js",
@@ -624,6 +674,11 @@
       "sha256": "dc4769f5614567c580ab3768273cc2e800344e05cb768630291107aa0be1a0b3"
     },
     {
+      "path": "native-client/kuaishou.js",
+      "bytes": 12720,
+      "sha256": "f6ec3537eb56dbb3c1ddd28addf284e83c83c38a650acfb1f47740e8da5b43ef"
+    },
+    {
       "path": "native-client/log-seo-tags-TY72EQWZ-DCHH-_Gl.js",
       "bytes": 1394,
       "sha256": "524993cbb810a045bff45a6ec560d9726ead9981d05f825972ec9b5437047578"
@@ -634,14 +689,39 @@
       "sha256": "1b9f4fe1fa3dc68be09f979e60e21b0d000ae036de0b1e459b40110f1f1118ec"
     },
     {
+      "path": "native-client/medal.js",
+      "bytes": 7893,
+      "sha256": "1c4c08c5e02c9236a02ea955faae2fbaeb7b93a279300b002f1e19dae64b0e58"
+    },
+    {
       "path": "native-client/meta-CwiYJk4F.js",
       "bytes": 678,
       "sha256": "4aa266a028e9bdf6fcf2b2bbcd7a61a8076b6e7ed7b9fe05f4820af17cc661bb"
     },
     {
+      "path": "native-client/notebook.js",
+      "bytes": 10651,
+      "sha256": "adc8fc1d9532ea187b2b03185a20739da244d2680284b7d706fa8441993d81af"
+    },
+    {
+      "path": "native-client/pass.js",
+      "bytes": 3199,
+      "sha256": "49ed25167b87e98372e8fc59ba690679f243f601e1c056ea3e66189f29fe4915"
+    },
+    {
       "path": "native-client/popupHandlerSingleton-UQuIhRSg.js",
       "bytes": 6258,
       "sha256": "3bef36a743ce6d5439b229358394ae01a098bab96d0dbdcfc617208346a37127"
+    },
+    {
+      "path": "native-client/portfolioScene.js",
+      "bytes": 2699,
+      "sha256": "448140316786f3f344d37fb44c95f7a8a0740d40ae28c3a812bbf63035583ed8"
+    },
+    {
+      "path": "native-client/pupu.js",
+      "bytes": 12253,
+      "sha256": "932f411406569582082f104533dac35001e5892bbb5a5548e7d0dde27d571983"
     },
     {
       "path": "native-client/rive-DN8nxF7J.js",
@@ -652,6 +732,16 @@
       "path": "native-client/root-C6D-dr4m.js",
       "bytes": 9497,
       "sha256": "d324b39f8b0bc0ce0e4990585fff28e6c21015915132f7d0d25a1e0e459d9ba3"
+    },
+    {
+      "path": "native-client/stage.js",
+      "bytes": 11761,
+      "sha256": "d26bf6bc15f10a2b9d3d301e2fddb5d1c9bf5cdddd42589f9e53d59e7f2df717"
+    },
+    {
+      "path": "native-client/studio.js",
+      "bytes": 3787,
+      "sha256": "eccc63f88c2c91c3aa24904ff8c30e144700e86bbf3fc23d17ef4efc8215e4b6"
     },
     {
       "path": "native-client/tailwind-G-N6aznT.css",
@@ -680,13 +770,13 @@
     },
     {
       "path": "portfolio/native.css",
-      "bytes": 31660,
-      "sha256": "9b0fae7b82aca57d18ae23c6b807bf961af0e2b38b3b41fa0ba528d544650ccf"
+      "bytes": 35632,
+      "sha256": "cd8e86421bd87c5688b162f8f77598f91b5f9ff47b4d3cf3f1ab4053692573f2"
     },
     {
       "path": "portfolio/native.js",
-      "bytes": 48582,
-      "sha256": "5bb67af95435ad0a2dd05f644706a33115137214a8413fbff659114d5ef1961d"
+      "bytes": 28320,
+      "sha256": "cad3e42c7f08194792653334c8833802d2c233a057b9e8ebf09c6227d495cf7d"
     },
     {
       "path": "scene-assets/00266f626d2f/ed8e777bc20f4f0d8e5591ec84e5432b.webm",
@@ -855,8 +945,8 @@
     },
     {
       "path": "scene-assets/9b72fac81644/AgenticScene.theatre-project-state.json",
-      "bytes": 17134,
-      "sha256": "c74bc09111871842eda1f9046d946062854bb58b18697de7f2da5e575d4c1da8"
+      "bytes": 17144,
+      "sha256": "b1eb246cc11f1ebbab538d2b57b5648a034b829a2f1596a75cf78abde086562a"
     },
     {
       "path": "scene-assets/9e7912adf8ca/SidekickScene.theatre-project-state_14_910d17ff-f5fb-4da0-920e-1b66f8d229b3.json",
