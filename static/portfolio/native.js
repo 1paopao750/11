@@ -124,7 +124,7 @@ var content_default = {
       coverWidth: 1200,
       coverHeight: 1353,
       pdf: "/11/assets/portfolio/fenwandao-ux-portfolio.pdf",
-      pdfPageCount: 25,
+      pdfPageCount: 17,
       summary: "\u805A\u7126\u73B0\u573A\u6587\u5A31\u4E0E\u6DF1\u5EA6\u89C2\u6F14\u9700\u6C42\uFF0C\u9488\u5BF9\u7EB7\u73A9\u5C9B App \u5C55\u5F00\u7684\u5168\u5C40\u89C6\u89C9\u4EA4\u4E92\u6539\u7248\u5347\u7EA7\u3002"
     },
     {

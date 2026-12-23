@@ -5,7 +5,7 @@
   "canonical": "https://1paopao750.github.io/11/editions/winter2026/",
   "appRoute": "/editions/winter2026",
   "resourceFiles": 433,
-  "resourceBytes": 189429052,
+  "resourceBytes": 187592066,
   "mappedRemoteAssets": 283,
   "files": [
     {
@@ -200,8 +200,8 @@
     },
     {
       "path": "assets/portfolio/fenwandao-ux-portfolio.pdf",
-      "bytes": 10907099,
-      "sha256": "8f3a476160bab10ba84714ad5b5cea0c7a5f0a8a21beaf3678393a0a867e9bc0"
+      "bytes": 9070113,
+      "sha256": "e581736d7ba790d910026ee1e6e3f557dc47e9fa50618210c25be08bec256361"
     },
     {
       "path": "assets/portfolio/fw-home.webp",
@@ -776,7 +776,7 @@
     {
       "path": "portfolio/native.js",
       "bytes": 28320,
-      "sha256": "cad3e42c7f08194792653334c8833802d2c233a057b9e8ebf09c6227d495cf7d"
+      "sha256": "19e40739e1a4510ed36f164991ca03d3f945eff6966a18e065f6f64a02e107df"
     },
     {
       "path": "scene-assets/00266f626d2f/ed8e777bc20f4f0d8e5591ec84e5432b.webm",
